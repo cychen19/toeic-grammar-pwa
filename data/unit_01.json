@@ -1,0 +1,94 @@
+{
+  "unitId": "unit_01",
+  "title": "單元一：詞性辨識（最穩搶分題）",
+  "subtitle": "不用看懂整句，看空格前後 2 個字就秒殺",
+  "lessonCards": [
+    {
+      "cardTitle": "1. 多益最常考的 4 種零件",
+      "body": "把英文句子想成組裝積木，多益 Part 5 超過三成題目只在考你「這個洞要塞哪一種形狀的字」。",
+      "bullets": [
+        "名詞 (n.)：人、事、物、概念（常見字尾：-tion / -ment / -al / -ity）",
+        "動詞 (v.)：動作或狀態（一句話的核心引擎）",
+        "形容詞 (adj.)：修飾名詞，翻成「……的」（常見字尾：-able / -ive / -ful / -al）",
+        "副詞 (adv.)：修飾動詞或形容詞，翻成「……地」（常見字尾：-ly）"
+      ],
+      "tip": "先背熟這幾個字尾，考場看到不認識的字也能直接猜出詞性。"
+    },
+    {
+      "cardTitle": "2. 三大必背「位置公式」",
+      "body": "不需要整句翻譯，看到空格前後出現這些線索字，直接套公式：",
+      "bullets": [
+        "公式 A（找名詞）：所有格 (my / their / 公司's) ＋ [名詞]",
+        "公式 B（找形容詞）：冠詞 (a / an / the) ＋ [形容詞] ＋ 名詞",
+        "公式 C（找副詞）：主詞 ＋ [副詞] ＋ 動詞（或 be動詞 ＋ [副詞] ＋ 形容詞）"
+      ],
+      "tip": "解題順序：先看四個選項是不是「長得很像的同家族字」→ 是的話立刻看空格前後找線索！"
+    }
+  ],
+  "questions": [
+    {
+      "id": "u01_q01",
+      "question": "All travel expenses require the supervisor's ______ before reimbursement can be processed.",
+      "translation": "所有差旅費用在辦理報銷前，都需要主管的核准。",
+      "highlightedSegments": [
+        { "text": "All travel expenses require the ", "type": "normal" },
+        { "text": "supervisor's", "type": "clue", "label": "所有格(誰的)" },
+        { "text": " ", "type": "normal" },
+        { "text": "approval", "type": "answer", "label": "缺名詞" },
+        { "text": " ", "type": "normal" },
+        { "text": "before", "type": "clue", "label": "後面換子句" },
+        { "text": " reimbursement can be processed.", "type": "normal" }
+      ],
+      "options": [
+        { "key": "A", "text": "approve", "pos": "動詞", "explain": "「批准」，所有格後面不能直接放原型動詞。" },
+        { "key": "B", "text": "approval", "pos": "名詞", "explain": "「核准」，符合「所有格 ＋ 名詞」結構，正解。" },
+        { "key": "C", "text": "approved", "pos": "形容詞/過去分詞", "explain": "「已核准的」，後面沒有接名詞給它修飾，所以不成立。" },
+        { "key": "D", "text": "approvingly", "pos": "副詞", "explain": "「贊許地」，無法接在所有格後面當受詞。" }
+      ],
+      "answer": "B",
+      "takeaway": "看到「名詞's / my / their」後面緊接空格，且後面沒有其他名詞時，99% 選名詞。"
+    },
+    {
+      "id": "u01_q02",
+      "question": "The new software provides a ______ solution to the company's data storage issues.",
+      "translation": "這套新軟體為公司的資料儲存問題提供了一個可靠的解決方案。",
+      "highlightedSegments": [
+        { "text": "The new software provides ", "type": "normal" },
+        { "text": "a", "type": "clue", "label": "冠詞" },
+        { "text": " ", "type": "normal" },
+        { "text": "reliable", "type": "answer", "label": "缺形容詞" },
+        { "text": " ", "type": "normal" },
+        { "text": "solution", "type": "clue", "label": "名詞" },
+        { "text": " to the company's data storage issues.", "type": "normal" }
+      ],
+      "options": [
+        { "key": "A", "text": "rely", "pos": "動詞", "explain": "「依賴」，冠詞與名詞之間不能塞原型動詞。" },
+        { "key": "B", "text": "reliable", "pos": "形容詞", "explain": "「可靠的」，用來修飾後面的名詞 solution，正解。" },
+        { "key": "C", "text": "reliably", "pos": "副詞", "explain": "「可靠地」，副詞不能直接修飾名詞。" },
+        { "key": "D", "text": "reliability", "pos": "名詞", "explain": "「可靠性」，這裡需要形容詞修飾 solution，而非兩個抽象名詞硬湊。" }
+      ],
+      "answer": "B",
+      "takeaway": "看到「a / an / the ＋ ______ ＋ 名詞」，中間空格優先選形容詞（常見 -able / -ive / -ful）。"
+    },
+    {
+      "id": "u01_q03",
+      "question": "Ms. Lin ______ reviewed the quarterly financial report to ensure there were no errors.",
+      "translation": "林小姐仔細地審閱了季度財務報告，以確保沒有任何錯誤。",
+      "highlightedSegments": [
+        { "text": "Ms. Lin ", "type": "normal" },
+        { "text": "carefully", "type": "answer", "label": "缺副詞" },
+        { "text": " ", "type": "normal" },
+        { "text": "reviewed", "type": "clue", "label": "動詞" },
+        { "text": " the quarterly financial report to ensure there were no errors.", "type": "normal" }
+      ],
+      "options": [
+        { "key": "A", "text": "care", "pos": "名詞/動詞", "explain": "「關心」，放在主詞與動詞中間會造成動詞重複衝突。" },
+        { "key": "B", "text": "careful", "pos": "形容詞", "explain": "「仔細的」，形容詞不能用來修飾動作 reviewed。" },
+        { "key": "C", "text": "carefully", "pos": "副詞", "explain": "「仔細地」，用來修飾後面的動詞 reviewed，正解。" },
+        { "key": "D", "text": "carefulness", "pos": "名詞", "explain": "「細心」，主詞後面不能無故再塞一個名詞。" }
+      ],
+      "answer": "C",
+      "takeaway": "句子結構已經完整（有主詞也有動詞）時，夾在中間修飾動作的「配件」選 -ly 副詞。"
+    }
+  ]
+}

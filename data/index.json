@@ -1,0 +1,16 @@
+{
+  "appTitle": "多益文法微課程",
+  "version": "1.0",
+  "units": [
+    {
+      "unitId": "unit_01",
+      "order": 1,
+      "tag": "必考基礎",
+      "title": "單元一：詞性辨識（最穩搶分題）",
+      "subtitle": "不用看懂整句，看空格前後 2 個字就秒殺",
+      "file": "./data/unit_01.json",
+      "lessonCount": 2,
+      "questionCount": 3
+    }
+  ]
+}
