@@ -4,25 +4,65 @@
   "subtitle": "不用看懂整句，看空格前後 2 個字就秒殺",
   "lessonCards": [
     {
-      "cardTitle": "1. 多益最常考的 4 種零件",
-      "body": "把英文句子想成組裝積木，多益 Part 5 超過三成題目只在考你「這個洞要塞哪一種形狀的字」。",
+      "cardTitle": "1. 為什麼這題不用看懂整句？",
+      "body": "多益 Part 5 有超過三成題目，四個選項長得幾乎一模一樣，只是尾巴不同（例如 approve / approval / approved / approvingly）。這代表它不是在考單字意思，而是在考「這個空格要放哪種詞性」。",
       "bullets": [
-        "名詞 (n.)：人、事、物、概念（常見字尾：-tion / -ment / -al / -ity）",
-        "動詞 (v.)：動作或狀態（一句話的核心引擎）",
-        "形容詞 (adj.)：修飾名詞，翻成「……的」（常見字尾：-able / -ive / -ful / -al）",
-        "副詞 (adv.)：修飾動詞或形容詞，翻成「……地」（常見字尾：-ly）"
+        "看到四個選項「開頭都一樣、只有字尾不同」→ 立刻啟動詞性秒殺模式！",
+        "不需要從頭把句子翻譯完，也不用怕遇到不認識的商務單字。",
+        "只要盯著空格「前面 1～2 個字」和「後面 1 個字」，套位置規則就能直接選出答案。"
       ],
-      "tip": "先背熟這幾個字尾，考場看到不認識的字也能直接猜出詞性。"
+      "tip": "考場黃金習慣：先掃一眼 A/B/C/D 選項！長得像同一家人的字，就不用浪費時間翻譯整句。"
     },
     {
-      "cardTitle": "2. 三大必背「位置公式」",
-      "body": "不需要整句翻譯，看到空格前後出現這些線索字，直接套公式：",
+      "cardTitle": "2. 怎麼找「名詞」？（代表人、事、物）",
+      "body": "名詞就是東西或概念的名字。英文裡有三個超好認的「名詞引路牌」：冠詞（就是 a / an / the）、所有格（就是 my / your / their / 公司's）、介系詞（就是 in / on / for / of）。看到它們後面緊接空格，而且後面沒有其他名詞時，空格就放名詞！",
       "bullets": [
-        "公式 A（找名詞）：所有格 (my / their / 公司's) ＋ [名詞]",
-        "公式 B（找形容詞）：冠詞 (a / an / the) ＋ [形容詞] ＋ 名詞",
-        "公式 C（找副詞）：主詞 ＋ [副詞] ＋ 動詞（或 be動詞 ＋ [副詞] ＋ 形容詞）"
+        "名詞常見字尾：-tion / -ment / -ity / -al（看到這些尾巴，八成是名詞）",
+        "冠詞後放名詞｜日常版：a [decision]（一個決定）→ 多益版：a final [decision]（一個最終決定）",
+        "所有格後放名詞｜日常版：my [book]（我的書）→ 多益版：the supervisor's [approval]（主管的核准）",
+        "介系詞後放名詞｜日常版：for [help]（為了幫忙）→ 多益版：for your [cooperation]（感謝您的配合）"
       ],
-      "tip": "解題順序：先看四個選項是不是「長得很像的同家族字」→ 是的話立刻看空格前後找線索！"
+      "tip": "口訣：看到 a / the / my / your / 某某's 後面是空格，且空格後直接遇到介系詞（for / in / before）或句點，99% 選名詞！"
+    },
+    {
+      "cardTitle": "3. 怎麼找「形容詞」？（翻成「……的」）",
+      "body": "形容詞的工作只有兩個：塞在名詞前面形容它（像「好吃的」蘋果），或是放在 be 動詞（就是 is / am / are / was / were）後面說明狀態（像「這本書很有趣」）。",
+      "bullets": [
+        "形容詞常見字尾：-able / -ive / -ful / -al（翻成中文通常都有「的」）",
+        "塞在名詞前面｜日常版：a [good] book（一本好書）→ 多益版：a [reliable] solution（一個可靠的方案）",
+        "放在 be 動詞後面｜日常版：The class was very [useful].（這堂課很有用）→ 多益版：The workshop was very [helpful].（這場研討會很有幫助）"
+      ],
+      "tip": "口訣：看到「a / the / 所有格 ＋ ______ ＋ 名詞」，夾在中間修飾名詞的空格，優先選形容詞！"
+    },
+    {
+      "cardTitle": "4. 怎麼找「副詞」？（翻成「……地」）",
+      "body": "副詞就像衣服上的配件，專門用來修飾「動作（動詞）」或「程度（形容詞）」。最大特色是：就算把副詞遮住不看，原本的句子文法依然完全通順！",
+      "bullets": [
+        "副詞超好認字尾：絕大多數都是 -ly 結尾（例如 carefully / highly / quickly）",
+        "修飾動詞｜日常版：He [quickly] ran.（他很快地跑）→ 多益版：Ms. Lin [carefully] reviewed the report.（林小姐仔細地審閱報告）",
+        "修飾形容詞｜日常版：She is [very] happy.（她非常開心）→ 多益版：Mr. Tanaka is [highly] skilled.（田中先生非常有經驗）"
+      ],
+      "tip": "口訣：把手遮住空格，發現句子已經有主詞、有動詞、結構很完整時，空格就塞 -ly 副詞！"
+    },
+    {
+      "cardTitle": "5. 怎麼找「動詞」？（一句話的心臟）",
+      "body": "每一句英文都一定要有一個「動詞」當心臟，沒有動詞句子就不會動。另外，看到助動詞（就是 will / can / must / should）或不定詞 to 後面直接接空格，也要放原型動詞。",
+      "bullets": [
+        "主詞後面缺心臟｜日常版：Tom [runs] a shop.（湯姆經營一家店）→ 多益版：The manager [supervises] daily operations.（經理督導日常營運）",
+        "助動詞後放原型動詞｜日常版：I will [send] it.（我會寄出它）→ 多益版：The team will [distribute] the catalog.（團隊將發送型錄）",
+        "to 後面放原型動詞｜日常版：plan to [go]（計畫去）→ 多益版：plans to [expand] its hours（計畫延長營業時間）"
+      ],
+      "tip": "口訣：先掃整句有沒有動詞！如果整句找不到動詞，或空格前面剛好是 will / must / can / to，就果斷選動詞！"
+    },
+    {
+      "cardTitle": "6. 實戰帶看示範（3 步秒殺）",
+      "body": "拿這句真題來演練：The company provides a ______ solution to the problem. 選項：(A) rely (B) reliable (C) reliably (D) reliability",
+      "bullets": [
+        "Step 1 看選項：四個字都長得像 rely 家族 → 確認這題考詞性，不用急著翻譯整句。",
+        "Step 2 盯空格前後：前面是冠詞 a（一個），後面是名詞 solution（方案）→ 夾在「a ＋ ______ ＋ 名詞」中間，立刻知道缺「形容詞」。",
+        "Step 3 靠字尾秒刪：(A) rely 沒字尾是動詞、(C) -ly 是副詞、(D) -ity 是名詞，全部刪掉 → 唯一形容詞字尾 -able 的 (B) reliable 秒殺正解！"
+      ],
+      "tip": "接下來 12 題涵蓋名詞、形容詞、副詞、動詞各 3 題，照著 Step 1→2→3 練習看看吧！"
     }
   ],
   "questions": [
@@ -31,19 +71,63 @@
       "question": "All travel expenses require the supervisor's ______ before reimbursement can be processed.",
       "translation": "所有差旅費用在辦理報銷前，都需要主管的核准。",
       "highlightedSegments": [
-        { "text": "All travel expenses require the ", "type": "normal" },
-        { "text": "supervisor's", "type": "clue", "label": "所有格(誰的)" },
-        { "text": " ", "type": "normal" },
-        { "text": "approval", "type": "answer", "label": "缺名詞" },
-        { "text": " ", "type": "normal" },
-        { "text": "before", "type": "clue", "label": "後面換子句" },
-        { "text": " reimbursement can be processed.", "type": "normal" }
+        {
+          "text": "All travel expenses require the ",
+          "type": "normal"
+        },
+        {
+          "text": "supervisor's",
+          "type": "clue",
+          "label": "所有格(誰的)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "approval",
+          "type": "answer",
+          "label": "缺名詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "before",
+          "type": "clue",
+          "label": "後面換子句"
+        },
+        {
+          "text": " reimbursement can be processed.",
+          "type": "normal"
+        }
       ],
       "options": [
-        { "key": "A", "text": "approve", "pos": "動詞", "explain": "「批准」，所有格後面不能直接放原型動詞。" },
-        { "key": "B", "text": "approval", "pos": "名詞", "explain": "「核准」，符合「所有格 ＋ 名詞」結構，正解。" },
-        { "key": "C", "text": "approved", "pos": "形容詞/過去分詞", "explain": "「已核准的」，後面沒有接名詞給它修飾，所以不成立。" },
-        { "key": "D", "text": "approvingly", "pos": "副詞", "explain": "「贊許地」，無法接在所有格後面當受詞。" }
+        {
+          "key": "A",
+          "text": "approve",
+          "pos": "動詞",
+          "explain": "「批准」，所有格後面不能直接放原型動詞。"
+        },
+        {
+          "key": "B",
+          "text": "approval",
+          "pos": "名詞",
+          "explain": "「核准」，符合「所有格 ＋ 名詞」結構，正解。"
+        },
+        {
+          "key": "C",
+          "text": "approved",
+          "pos": "形容詞/過去分詞",
+          "explain": "「已核准的」，後面沒有接名詞給它修飾，所以不成立。"
+        },
+        {
+          "key": "D",
+          "text": "approvingly",
+          "pos": "副詞",
+          "explain": "「贊許地」，無法接在所有格後面當受詞。"
+        }
       ],
       "answer": "B",
       "takeaway": "看到「名詞's / my / their」後面緊接空格，且後面沒有其他名詞時，99% 選名詞。"
@@ -53,19 +137,63 @@
       "question": "The new software provides a ______ solution to the company's data storage issues.",
       "translation": "這套新軟體為公司的資料儲存問題提供了一個可靠的解決方案。",
       "highlightedSegments": [
-        { "text": "The new software provides ", "type": "normal" },
-        { "text": "a", "type": "clue", "label": "冠詞" },
-        { "text": " ", "type": "normal" },
-        { "text": "reliable", "type": "answer", "label": "缺形容詞" },
-        { "text": " ", "type": "normal" },
-        { "text": "solution", "type": "clue", "label": "名詞" },
-        { "text": " to the company's data storage issues.", "type": "normal" }
+        {
+          "text": "The new software provides ",
+          "type": "normal"
+        },
+        {
+          "text": "a",
+          "type": "clue",
+          "label": "冠詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "reliable",
+          "type": "answer",
+          "label": "缺形容詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "solution",
+          "type": "clue",
+          "label": "名詞"
+        },
+        {
+          "text": " to the company's data storage issues.",
+          "type": "normal"
+        }
       ],
       "options": [
-        { "key": "A", "text": "rely", "pos": "動詞", "explain": "「依賴」，冠詞與名詞之間不能塞原型動詞。" },
-        { "key": "B", "text": "reliable", "pos": "形容詞", "explain": "「可靠的」，用來修飾後面的名詞 solution，正解。" },
-        { "key": "C", "text": "reliably", "pos": "副詞", "explain": "「可靠地」，副詞不能直接修飾名詞。" },
-        { "key": "D", "text": "reliability", "pos": "名詞", "explain": "「可靠性」，這裡需要形容詞修飾 solution，而非兩個抽象名詞硬湊。" }
+        {
+          "key": "A",
+          "text": "rely",
+          "pos": "動詞",
+          "explain": "「依賴」，冠詞與名詞之間不能塞原型動詞。"
+        },
+        {
+          "key": "B",
+          "text": "reliable",
+          "pos": "形容詞",
+          "explain": "「可靠的」，用來修飾後面的名詞 solution，正解。"
+        },
+        {
+          "key": "C",
+          "text": "reliably",
+          "pos": "副詞",
+          "explain": "「可靠地」，副詞不能直接修飾名詞。"
+        },
+        {
+          "key": "D",
+          "text": "reliability",
+          "pos": "名詞",
+          "explain": "「可靠性」，這裡需要形容詞修飾 solution，而非兩個抽象名詞硬湊。"
+        }
       ],
       "answer": "B",
       "takeaway": "看到「a / an / the ＋ ______ ＋ 名詞」，中間空格優先選形容詞（常見 -able / -ive / -ful）。"
@@ -75,20 +203,642 @@
       "question": "Ms. Lin ______ reviewed the quarterly financial report to ensure there were no errors.",
       "translation": "林小姐仔細地審閱了季度財務報告，以確保沒有任何錯誤。",
       "highlightedSegments": [
-        { "text": "Ms. Lin ", "type": "normal" },
-        { "text": "carefully", "type": "answer", "label": "缺副詞" },
-        { "text": " ", "type": "normal" },
-        { "text": "reviewed", "type": "clue", "label": "動詞" },
-        { "text": " the quarterly financial report to ensure there were no errors.", "type": "normal" }
+        {
+          "text": "Ms. Lin ",
+          "type": "normal"
+        },
+        {
+          "text": "carefully",
+          "type": "answer",
+          "label": "缺副詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "reviewed",
+          "type": "clue",
+          "label": "動詞"
+        },
+        {
+          "text": " the quarterly financial report to ensure there were no errors.",
+          "type": "normal"
+        }
       ],
       "options": [
-        { "key": "A", "text": "care", "pos": "名詞/動詞", "explain": "「關心」，放在主詞與動詞中間會造成動詞重複衝突。" },
-        { "key": "B", "text": "careful", "pos": "形容詞", "explain": "「仔細的」，形容詞不能用來修飾動作 reviewed。" },
-        { "key": "C", "text": "carefully", "pos": "副詞", "explain": "「仔細地」，用來修飾後面的動詞 reviewed，正解。" },
-        { "key": "D", "text": "carefulness", "pos": "名詞", "explain": "「細心」，主詞後面不能無故再塞一個名詞。" }
+        {
+          "key": "A",
+          "text": "care",
+          "pos": "名詞/動詞",
+          "explain": "「關心」，放在主詞與動詞中間會造成動詞重複衝突。"
+        },
+        {
+          "key": "B",
+          "text": "careful",
+          "pos": "形容詞",
+          "explain": "「仔細的」，形容詞不能用來修飾動作 reviewed。"
+        },
+        {
+          "key": "C",
+          "text": "carefully",
+          "pos": "副詞",
+          "explain": "「仔細地」，用來修飾後面的動詞 reviewed，正解。"
+        },
+        {
+          "key": "D",
+          "text": "carefulness",
+          "pos": "名詞",
+          "explain": "「細心」，主詞後面不能無故再塞一個名詞。"
+        }
       ],
       "answer": "C",
       "takeaway": "句子結構已經完整（有主詞也有動詞）時，夾在中間修飾動作的「配件」選 -ly 副詞。"
+    },
+    {
+      "id": "u01_q04",
+      "question": "The marketing team will ______ the new product catalog to all clients tomorrow morning.",
+      "translation": "行銷團隊將於明天早上把新產品型錄分發給所有客戶。",
+      "highlightedSegments": [
+        {
+          "text": "The marketing team ",
+          "type": "normal"
+        },
+        {
+          "text": "will",
+          "type": "clue",
+          "label": "助動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "distribute",
+          "type": "answer",
+          "label": "缺原型動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the new product catalog",
+          "type": "clue",
+          "label": "受詞(名詞)"
+        },
+        {
+          "text": " to all clients tomorrow morning.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "distribute",
+          "pos": "動詞",
+          "explain": "「分發、發送」，接在助動詞 will 後面用原型動詞，正解。"
+        },
+        {
+          "key": "B",
+          "text": "distribution",
+          "pos": "名詞",
+          "explain": "「分發、配送」，助動詞 will 後面不能接名詞。"
+        },
+        {
+          "key": "C",
+          "text": "distributive",
+          "pos": "形容詞",
+          "explain": "「分配的」，助動詞 will 後面不能直接接形容詞。"
+        },
+        {
+          "key": "D",
+          "text": "distributor",
+          "pos": "名詞",
+          "explain": "「經銷商」，指人或公司的名詞，無法當助動詞後的動作。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "看到助動詞（will / can / must / should）後面是空格，且後面接著受詞，直接選原型動詞。"
+    },
+    {
+      "id": "u01_q05",
+      "question": "Thank you for your ______ in updating the office safety guidelines.",
+      "translation": "感謝您協助配合更新辦公室安全指南。",
+      "highlightedSegments": [
+        {
+          "text": "Thank you for ",
+          "type": "normal"
+        },
+        {
+          "text": "your",
+          "type": "clue",
+          "label": "所有格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "cooperation",
+          "type": "answer",
+          "label": "缺名詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "in",
+          "type": "clue",
+          "label": "介系詞(切斷)"
+        },
+        {
+          "text": " updating the office safety guidelines.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "cooperate",
+          "pos": "動詞",
+          "explain": "「合作」，所有格 your 後面不能接動詞。"
+        },
+        {
+          "key": "B",
+          "text": "cooperatively",
+          "pos": "副詞",
+          "explain": "「合作地」，所有格後面不能只放副詞。"
+        },
+        {
+          "key": "C",
+          "text": "cooperative",
+          "pos": "形容詞",
+          "explain": "「合作的」，後面是介系詞 in，沒有名詞給它修飾。"
+        },
+        {
+          "key": "D",
+          "text": "cooperation",
+          "pos": "名詞",
+          "explain": "「合作、配合」，-tion 結尾名詞接在 your 後面，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "看到「your / our / their ＋ ______ ＋ 介系詞(in / on / for)」，空格一定是名詞（常考 -tion）。"
+    },
+    {
+      "id": "u01_q06",
+      "question": "The training workshop was very ______ for employees who recently joined the sales department.",
+      "translation": "這場培訓研討會對剛加入業務部的員工非常有幫助。",
+      "highlightedSegments": [
+        {
+          "text": "The training workshop ",
+          "type": "normal"
+        },
+        {
+          "text": "was very",
+          "type": "clue",
+          "label": "be動詞+非常"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "helpful",
+          "type": "answer",
+          "label": "缺形容詞"
+        },
+        {
+          "text": " for employees who recently joined the sales department.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "helpful",
+          "pos": "形容詞",
+          "explain": "「有幫助的」，放在 be 動詞與 very 後面形容研討會，正解。"
+        },
+        {
+          "key": "B",
+          "text": "help",
+          "pos": "動詞/名詞",
+          "explain": "「幫助」，was very 後面不能接原型動詞或裸名詞。"
+        },
+        {
+          "key": "C",
+          "text": "helpfully",
+          "pos": "副詞",
+          "explain": "「熱心地」，這裡是在描述主詞（研討會）的性質，要用形容詞而非副詞。"
+        },
+        {
+          "key": "D",
+          "text": "helpfulness",
+          "pos": "名詞",
+          "explain": "「樂於助人」，very 是修飾形容詞或副詞的，不能直接修飾名詞。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "看到「be動詞 (is/are/was/were) ＋ very ＋ ______」，後面幾乎就是形容詞（常見 -ful）。"
+    },
+    {
+      "id": "u01_q07",
+      "question": "Online orders have increased ______ since the store launched its mobile application.",
+      "translation": "自從商店推出手機應用程式以來，線上訂單已大幅增加。",
+      "highlightedSegments": [
+        {
+          "text": "Online orders ",
+          "type": "normal"
+        },
+        {
+          "text": "have increased",
+          "type": "clue",
+          "label": "動詞已完成"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "significantly",
+          "type": "answer",
+          "label": "缺副詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "since",
+          "type": "clue",
+          "label": "後面換子句"
+        },
+        {
+          "text": " the store launched its mobile application.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "significant",
+          "pos": "形容詞",
+          "explain": "「顯著的」，形容詞不能用來修飾動詞 have increased。"
+        },
+        {
+          "key": "B",
+          "text": "significance",
+          "pos": "名詞",
+          "explain": "「重要性」，increased 在這裡表示「增加」，後面不需要接抽象名詞。"
+        },
+        {
+          "key": "C",
+          "text": "significantly",
+          "pos": "副詞",
+          "explain": "「顯著地、大幅地」，修飾前面的動詞 increased，正解。"
+        },
+        {
+          "key": "D",
+          "text": "signify",
+          "pos": "動詞",
+          "explain": "「意味著」，前面已經有動詞 have increased，不能再接原型動詞。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "前半句主詞＋動詞已經完整（Online orders have increased），用來補充「增加多少」就選 -ly 副詞。"
+    },
+    {
+      "id": "u01_q08",
+      "question": "The newly hired manager ______ the daily operations of the downtown hotel.",
+      "translation": "這位新聘的經理負責督導市中心飯店的日常營運。",
+      "highlightedSegments": [
+        {
+          "text": "The newly hired ",
+          "type": "normal"
+        },
+        {
+          "text": "manager",
+          "type": "clue",
+          "label": "單數主詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "supervises",
+          "type": "answer",
+          "label": "缺動詞(心臟)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the daily operations",
+          "type": "clue",
+          "label": "受詞"
+        },
+        {
+          "text": " of the downtown hotel.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "supervision",
+          "pos": "名詞",
+          "explain": "「監督」，選名詞會讓整個句子完全沒有動詞。"
+        },
+        {
+          "key": "B",
+          "text": "supervisor",
+          "pos": "名詞",
+          "explain": "「主管」，兩個指人的名詞 manager 和 supervisor 不能直接撞在一起。"
+        },
+        {
+          "key": "C",
+          "text": "supervisory",
+          "pos": "形容詞",
+          "explain": "「監督的」，放進去整句依然缺少主要動詞。"
+        },
+        {
+          "key": "D",
+          "text": "supervises",
+          "pos": "動詞",
+          "explain": "「督導、管理」，搭配單數主詞 manager 的第三人稱單數動詞，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "掃完整句發現完全沒有動詞時，主詞後面那個空格就是句子的心臟，直接找動詞！"
+    },
+    {
+      "id": "u01_q09",
+      "question": "The committee reached a final ______ after reviewing all three vendor proposals.",
+      "translation": "委員會在審閱完所有三份廠商提案後，做出了最終決定。",
+      "highlightedSegments": [
+        {
+          "text": "The committee reached ",
+          "type": "normal"
+        },
+        {
+          "text": "a final",
+          "type": "clue",
+          "label": "冠詞+形容詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "decision",
+          "type": "answer",
+          "label": "缺名詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "after",
+          "type": "clue",
+          "label": "介系詞(切斷)"
+        },
+        {
+          "text": " reviewing all three vendor proposals.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "decide",
+          "pos": "動詞",
+          "explain": "「決定」，冠詞 a 與形容詞 final 後面不能接動詞。"
+        },
+        {
+          "key": "B",
+          "text": "decision",
+          "pos": "名詞",
+          "explain": "「決定」，接在「a ＋ 形容詞 final」後面完成名詞片語，正解。"
+        },
+        {
+          "key": "C",
+          "text": "decisive",
+          "pos": "形容詞",
+          "explain": "「果斷的」，後面沒有名詞可以讓 final 與 decisive 修飾。"
+        },
+        {
+          "key": "D",
+          "text": "decisively",
+          "pos": "副詞",
+          "explain": "「果斷地」，冠詞 a 後面不能接副詞就結束。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "看到「a / an / the ＋ 形容詞 ＋ ______」且後面沒有名詞，空格一定放名詞（常見 -sion / -tion）。"
+    },
+    {
+      "id": "u01_q10",
+      "question": "Thanks to the team's ______ efforts, the office renovation finished two days ahead of schedule.",
+      "translation": "多虧了團隊的共同努力，辦公室翻修工程比預定進度提前兩天完工。",
+      "highlightedSegments": [
+        {
+          "text": "Thanks to ",
+          "type": "normal"
+        },
+        {
+          "text": "the team's",
+          "type": "clue",
+          "label": "所有格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "collaborative",
+          "type": "answer",
+          "label": "缺形容詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "efforts",
+          "type": "clue",
+          "label": "名詞"
+        },
+        {
+          "text": ", the office renovation finished two days ahead of schedule.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "collaborative",
+          "pos": "形容詞",
+          "explain": "「合作的、共同的」，-ive 結尾形容詞修飾名詞 efforts，正解。"
+        },
+        {
+          "key": "B",
+          "text": "collaboration",
+          "pos": "名詞",
+          "explain": "「合作」，這裡已有核心名詞 efforts，需要用形容詞來形容它。"
+        },
+        {
+          "key": "C",
+          "text": "collaborate",
+          "pos": "動詞",
+          "explain": "「合作」，不能夾在所有格與名詞中間當修飾語。"
+        },
+        {
+          "key": "D",
+          "text": "collaboratively",
+          "pos": "副詞",
+          "explain": "「合作地」，副詞不能直接修飾名詞 efforts。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "看到「所有格 ＋ ______ ＋ 名詞」，中間空格要填形容詞來修飾後面的名詞（常見 -ive）。"
+    },
+    {
+      "id": "u01_q11",
+      "question": "Mr. Tanaka is ______ skilled at negotiating international shipping contracts.",
+      "translation": "田中先生非常擅長談判國際航運合約。",
+      "highlightedSegments": [
+        {
+          "text": "Mr. Tanaka ",
+          "type": "normal"
+        },
+        {
+          "text": "is",
+          "type": "clue",
+          "label": "be動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "highly",
+          "type": "answer",
+          "label": "缺副詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "skilled",
+          "type": "clue",
+          "label": "形容詞"
+        },
+        {
+          "text": " at negotiating international shipping contracts.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "high",
+          "pos": "形容詞",
+          "explain": "「高的」，形容詞不能用來修飾另一個形容詞 skilled。"
+        },
+        {
+          "key": "B",
+          "text": "height",
+          "pos": "名詞",
+          "explain": "「高度」，名詞不能放在形容詞 skilled 前面表示程度。"
+        },
+        {
+          "key": "C",
+          "text": "higher",
+          "pos": "形容詞比較級",
+          "explain": "「更高的」，依然是形容詞，無法修飾形容詞 skilled。"
+        },
+        {
+          "key": "D",
+          "text": "highly",
+          "pos": "副詞",
+          "explain": "「非常、高度地」，副詞修飾後面的形容詞 skilled，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "看到「be動詞 ＋ ______ ＋ 形容詞」，用來修飾形容詞程度的一定選副詞（highly / extremely）。"
+    },
+    {
+      "id": "u01_q12",
+      "question": "The regional office plans to ______ its customer service hours starting next month.",
+      "translation": "地區辦事處計畫從下個月起延長客服服務時間。",
+      "highlightedSegments": [
+        {
+          "text": "The regional office plans ",
+          "type": "normal"
+        },
+        {
+          "text": "to",
+          "type": "clue",
+          "label": "不定詞to"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "expand",
+          "type": "answer",
+          "label": "缺原型動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "its customer service hours",
+          "type": "clue",
+          "label": "受詞"
+        },
+        {
+          "text": " starting next month.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "expansion",
+          "pos": "名詞",
+          "explain": "「擴張」，plan to 後面要接原型動詞，且後面已有受詞 hours。"
+        },
+        {
+          "key": "B",
+          "text": "expansive",
+          "pos": "形容詞",
+          "explain": "「廣闊的」，plan to 後面不能接形容詞。"
+        },
+        {
+          "key": "C",
+          "text": "expand",
+          "pos": "動詞",
+          "explain": "「擴大、延長」，符合「plan to ＋ 原型動詞」用法，正解。"
+        },
+        {
+          "key": "D",
+          "text": "expansively",
+          "pos": "副詞",
+          "explain": "「廣泛地」，放副詞會缺少 to 後面的動作動詞。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「plan to / want to / need to ＋ ______ ＋ 受詞」，to 後面永遠接原型動詞。"
     }
   ]
 }

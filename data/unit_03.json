@@ -1,0 +1,738 @@
+{
+  "unitId": "unit_03",
+  "title": "單元三：連接詞 vs. 介系詞（二選一必考題）",
+  "subtitle": "中文意思一模一樣！只看後面有沒有動詞就秒解",
+  "lessonCards": [
+    {
+      "cardTitle": "1. 這題考超簡單二選一：後面是「句子」還是「名詞」？",
+      "body": "多益最愛出長得很像、中文意思也幾乎一樣的選項（例如 although 和 despite 都翻成「雖然／儘管」）。差別只有一個：空格後面跟的是「完整句子」還是「名詞」！",
+      "bullets": [
+        "連接詞（就是 because / although / while / if）：後面一定要接「完整句子（有主詞＋動詞）」。",
+        "介系詞（就是 because of / due to / despite / during / without）：後面只能接「名詞（沒有動詞）」。",
+        "中文翻譯幫不上忙時，別急著猜意思，先看空格後面「有沒有動詞」就能直接刪掉一半以上選項！"
+      ],
+      "tip": "鐵律一句話：後面「有動詞」→ 選連接詞；後面「沒動詞（只有名詞）」→ 選介系詞！"
+    },
+    {
+      "cardTitle": "2. 怎麼 3 秒一眼認出「完整句子」？",
+      "body": "從空格往後看到逗號或句點，只要裡面出現「誰（主詞）＋做什麼（動詞，包含 is/are/was/were）」，它就是完整句子；如果只是一串名詞，就不是句子！",
+      "bullets": [
+        "是完整句子（有動詞）｜日常版：it [rained]（下雨了）→ 多益版：the printer [is] expensive（這台印表機很貴）",
+        "只是名詞（沒有動詞）｜日常版：the heavy rain（這場大雨）→ 多益版：the three-month factory renovation（為期三個月的工廠翻修）",
+        "小心別被字數騙了！即使名詞片語長達 5 個字，只要裡面沒有動詞，它依然只是「名詞」！"
+      ],
+      "tip": "口訣：從空格往後掃到逗號/句點，找得到動詞（is / was / wanted / raised）就選連接詞，找不到就選介系詞！"
+    },
+    {
+      "cardTitle": "3. 必背「因為／雖然」黃金對照表",
+      "body": "這兩組是多益 Part 5 幾乎每場必考的雙胞胎，背起來直接白賺分數：",
+      "bullets": [
+        "【因為】because ＋ 句子｜日常版：[because] he was tired → 多益版：[because] he wanted to test the microphone（因為他想測試麥克風）",
+        "【因為】because of / due to ＋ 名詞｜日常版：[because of] the rain → 多益版：[due to] an electrical inspection（由於電力檢查）",
+        "【雖然】although / even though ＋ 句子｜日常版：[Although] it is small → 多益版：[Although] the printer is expensive（雖然印表機很貴）",
+        "【雖然】despite ＋ 名詞｜日常版：[Despite] the rain → 多益版：[Despite] a tight deadline（儘管期限緊迫）"
+      ],
+      "tip": "超級好記：because of、due to 裡面有小介系詞 of / to，所以後面一定只能接名詞！despite 後面也千萬別加 of！"
+    },
+    {
+      "cardTitle": "4. 必背「在……期間／條件」黃金對照表",
+      "body": "除了因為和雖然，多益也超常拿「時間期間」和「條件」來考連接詞與介系詞的差別：",
+      "bullets": [
+        "【在……期間】while ＋ 句子｜日常版：[while] I eat（在我吃飯時）→ 多益版：[while] they wait for their rooms（在他們等房間準備好時）",
+        "【在……期間】during ＋ 名詞｜日常版：[during] the movie（在電影期間）→ 多益版：[during] the annual meeting（在年度會議期間）",
+        "【如果】if ＋ 句子｜日常版：[if] you see him → 多益版：[if] you notice any mistakes（如果你發現任何錯誤）",
+        "【沒有】without ＋ 名詞｜日常版：[without] a key（沒有鑰匙）→ 多益版：[without] a valid security badge（沒有有效識別證）"
+      ],
+      "tip": "口訣：during 和 without 永遠只接名詞；while 和 if 後面要接「主詞＋動詞」！"
+    },
+    {
+      "cardTitle": "5. 實戰帶看示範（3 步秒殺）",
+      "body": "拿這句真題來演練：______ the heavy rain, the outdoor event started on time. 選項：(A) Although (B) Despite (C) Because (D) While",
+      "bullets": [
+        "Step 1 掃選項：看到 Although（雖然）和 Despite（儘管）同時出現 → 立刻知道這題考「連接詞 vs. 介系詞」！",
+        "Step 2 盯空格到逗號之間：the heavy rain（大雨）裡面有動詞嗎？沒有！它只是名詞片語 → 立刻鎖定要選「介系詞」。",
+        "Step 3 排除錯誤：(A) Although、(C) Because、(D) While 全都是連接詞，後面必須接動詞，全部刪掉 → 唯一介系詞 (B) Despite 3 秒正解！"
+      ],
+      "tip": "做題時先抓「後面有沒有動詞」，再順一下語意是「因為（順）」還是「雖然（轉折）」，12 題實戰開始！"
+    }
+  ],
+  "questions": [
+    {
+      "id": "u03_q01",
+      "question": "______ the heavy rain, the outdoor product launch started right on schedule.",
+      "translation": "儘管下著大雨，這場戶外產品發表會仍準時開始。",
+      "highlightedSegments": [
+        {
+          "text": "Despite",
+          "type": "answer",
+          "label": "介系詞(儘管)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the heavy rain",
+          "type": "clue",
+          "label": "名詞(無動詞)"
+        },
+        {
+          "text": ", the outdoor product launch started right on schedule.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Although",
+          "pos": "連接詞",
+          "explain": "「雖然」，後面必須接有動詞的完整句子，不能只接名詞 the heavy rain。"
+        },
+        {
+          "key": "B",
+          "text": "Despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，後面直接接名詞片語 the heavy rain，且符合轉折語意，正解。"
+        },
+        {
+          "key": "C",
+          "text": "Because",
+          "pos": "連接詞",
+          "explain": "「因為」，後面要接完整句子，且「因為大雨所以準時開始」語意不合。"
+        },
+        {
+          "key": "D",
+          "text": "While",
+          "pos": "連接詞",
+          "explain": "「當……時候」，後面需要接完整句子，不能單獨接名詞。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "看到空格到逗號之間「只有名詞、沒有動詞」，且前後語意相反 → 秒選 Despite！"
+    },
+    {
+      "id": "u03_q02",
+      "question": "______ the new printer is expensive, it saves the office a lot of electricity every month.",
+      "translation": "雖然這台新印表機很貴，但它每個月能為辦公室省下很多電費。",
+      "highlightedSegments": [
+        {
+          "text": "Although",
+          "type": "answer",
+          "label": "連接詞(雖然)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the new printer is",
+          "type": "clue",
+          "label": "主詞+動詞(句子)"
+        },
+        {
+          "text": " expensive, it saves the office a lot of electricity every month.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Although",
+          "pos": "連接詞",
+          "explain": "「雖然」，後面有主詞 the new printer 和動詞 is，且前後是轉折關係，正解。"
+        },
+        {
+          "key": "B",
+          "text": "Despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，介系詞後面不能接含有動詞 is 的完整句子。"
+        },
+        {
+          "key": "C",
+          "text": "During",
+          "pos": "介系詞",
+          "explain": "「在……期間」，只能接表示時間的名詞，不能接句子。"
+        },
+        {
+          "key": "D",
+          "text": "Because of",
+          "pos": "介系詞片語",
+          "explain": "「因為」，後面只能接名詞，不能接完整句子。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "空格後面出現「主詞 ＋ is（有動詞）」，介系詞全部淘汰，唯一連接詞 Although 秒殺！"
+    },
+    {
+      "id": "u03_q03",
+      "question": "The afternoon flight to Singapore was delayed ______ severe weather conditions.",
+      "translation": "下午飛往新加坡的班機因為惡劣天氣狀況而延誤。",
+      "highlightedSegments": [
+        {
+          "text": "The afternoon flight to Singapore was delayed ",
+          "type": "normal"
+        },
+        {
+          "text": "because of",
+          "type": "answer",
+          "label": "介系詞(因為)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "severe weather conditions",
+          "type": "clue",
+          "label": "名詞(無動詞)"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "because",
+          "pos": "連接詞",
+          "explain": "「因為」，連接詞後面要有主詞和動詞，不能只接名詞片語。"
+        },
+        {
+          "key": "B",
+          "text": "while",
+          "pos": "連接詞",
+          "explain": "「當……時候」，後面需要接完整句子，且語意不合。"
+        },
+        {
+          "key": "C",
+          "text": "although",
+          "pos": "連接詞",
+          "explain": "「雖然」，後面需要接完整句子，且因果語意不符。"
+        },
+        {
+          "key": "D",
+          "text": "because of",
+          "pos": "介系詞片語",
+          "explain": "「因為」，後面直接接名詞 severe weather conditions，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "「班機延誤」是因為「惡劣天氣（名詞、沒動詞）」→ 有 of 的 because of 才能接名詞！"
+    },
+    {
+      "id": "u03_q04",
+      "question": "Please turn off your mobile phones ______ the annual shareholders' meeting.",
+      "translation": "在年度股東大會期間，請關閉您的手機。",
+      "highlightedSegments": [
+        {
+          "text": "Please turn off your mobile phones ",
+          "type": "normal"
+        },
+        {
+          "text": "during",
+          "type": "answer",
+          "label": "介系詞(期間)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the annual shareholders' meeting",
+          "type": "clue",
+          "label": "時間活動名詞"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "while",
+          "pos": "連接詞",
+          "explain": "「在……期間」，while 後面必須接有動詞的句子（或 V-ing），不能只接名詞。"
+        },
+        {
+          "key": "B",
+          "text": "because",
+          "pos": "連接詞",
+          "explain": "「因為」，後面要接完整句子，不能接名詞。"
+        },
+        {
+          "key": "C",
+          "text": "during",
+          "pos": "介系詞",
+          "explain": "「在……期間」，後面直接接活動名詞 the annual shareholders' meeting，正解。"
+        },
+        {
+          "key": "D",
+          "text": "if",
+          "pos": "連接詞",
+          "explain": "「如果」，後面要接完整句子，不能接名詞。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「the ... meeting / conference / holiday」這種活動名詞，表達「在……期間」一律選 during！"
+    },
+    {
+      "id": "u03_q05",
+      "question": "Mr. Sato arrived early at the conference hall ______ he wanted to test the microphone.",
+      "translation": "佐藤先生提早抵達會議廳，因為他想先測試麥克風。",
+      "highlightedSegments": [
+        {
+          "text": "Mr. Sato arrived early at the conference hall ",
+          "type": "normal"
+        },
+        {
+          "text": "because",
+          "type": "answer",
+          "label": "連接詞(因為)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "he wanted",
+          "type": "clue",
+          "label": "主詞+動詞(句子)"
+        },
+        {
+          "text": " to test the microphone.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "because",
+          "pos": "連接詞",
+          "explain": "「因為」，後面接著完整句子 he wanted to test...，說明提早到的原因，正解。"
+        },
+        {
+          "key": "B",
+          "text": "because of",
+          "pos": "介系詞片語",
+          "explain": "「因為」，後面只能接名詞，不能接有動詞 wanted 的句子。"
+        },
+        {
+          "key": "C",
+          "text": "due to",
+          "pos": "介系詞片語",
+          "explain": "「由於」，同樣是介系詞，後面不能接主詞＋動詞。"
+        },
+        {
+          "key": "D",
+          "text": "despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，只能接名詞，且前後是因果而非轉折關係。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "空格後面看到「he wanted（主詞＋動詞）」，三個介系詞直接刪掉，選連接詞 because！"
+    },
+    {
+      "id": "u03_q06",
+      "question": "The downtown store will close two hours early today ______ an electrical inspection.",
+      "translation": "市中心門市今天由於電力檢查，將提早兩小時打烊。",
+      "highlightedSegments": [
+        {
+          "text": "The downtown store will close two hours early today ",
+          "type": "normal"
+        },
+        {
+          "text": "due to",
+          "type": "answer",
+          "label": "介系詞(由於)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "an electrical inspection",
+          "type": "clue",
+          "label": "名詞(無動詞)"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "because",
+          "pos": "連接詞",
+          "explain": "「因為」，後面需要有主詞與動詞，不能只接名詞 an electrical inspection。"
+        },
+        {
+          "key": "B",
+          "text": "although",
+          "pos": "連接詞",
+          "explain": "「雖然」，需要接完整句子，且語意不合。"
+        },
+        {
+          "key": "C",
+          "text": "while",
+          "pos": "連接詞",
+          "explain": "「當……時候」，需要接完整句子，不能單獨接名詞。"
+        },
+        {
+          "key": "D",
+          "text": "due to",
+          "pos": "介系詞片語",
+          "explain": "「由於、因為」，後面直接接名詞 an electrical inspection，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "多益公告最愛用「due to ＋ 名詞」表示「由於……原因」（例如 due to maintenance / weather）。"
+    },
+    {
+      "id": "u03_q07",
+      "question": "Guests can enjoy complimentary coffee in the lobby ______ they wait for their rooms to be ready.",
+      "translation": "賓客在等待房間準備好的期間，可以在大廳享用免費咖啡。",
+      "highlightedSegments": [
+        {
+          "text": "Guests can enjoy complimentary coffee in the lobby ",
+          "type": "normal"
+        },
+        {
+          "text": "while",
+          "type": "answer",
+          "label": "連接詞(在…期間)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "they wait",
+          "type": "clue",
+          "label": "主詞+動詞(句子)"
+        },
+        {
+          "text": " for their rooms to be ready.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "during",
+          "pos": "介系詞",
+          "explain": "「在……期間」，後面只能接名詞，不能接完整句子 they wait。"
+        },
+        {
+          "key": "B",
+          "text": "while",
+          "pos": "連接詞",
+          "explain": "「在……期間」，後面接著完整句子 they wait...，表示兩個動作同時發生，正解。"
+        },
+        {
+          "key": "C",
+          "text": "despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，只能接名詞，不能接句子。"
+        },
+        {
+          "key": "D",
+          "text": "without",
+          "pos": "介系詞",
+          "explain": "「沒有」，只能接名詞或 V-ing，不能接主詞＋動詞。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "同樣翻成「在……期間」：後面有「they wait（主詞＋動詞）」就選 while，只有名詞才選 during！"
+    },
+    {
+      "id": "u03_q08",
+      "question": "Visitors are not permitted to enter the research laboratory ______ a valid security badge.",
+      "translation": "沒有有效安全識別證的訪客不得進入研究實驗室。",
+      "highlightedSegments": [
+        {
+          "text": "Visitors are not permitted to enter the research laboratory ",
+          "type": "normal"
+        },
+        {
+          "text": "without",
+          "type": "answer",
+          "label": "介系詞(沒有)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "a valid security badge",
+          "type": "clue",
+          "label": "名詞(無動詞)"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "if",
+          "pos": "連接詞",
+          "explain": "「如果」，後面必須接完整句子，不能只接名詞 a valid security badge。"
+        },
+        {
+          "key": "B",
+          "text": "unless",
+          "pos": "連接詞",
+          "explain": "「除非」，同樣是連接詞，後面需要有主詞和動詞。"
+        },
+        {
+          "key": "C",
+          "text": "without",
+          "pos": "介系詞",
+          "explain": "「沒有」，後面直接接名詞 a valid security badge，語意與文法完全符合，正解。"
+        },
+        {
+          "key": "D",
+          "text": "although",
+          "pos": "連接詞",
+          "explain": "「雖然」，需要接完整句子，不能只接名詞。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「不能進入／無法使用 ＋ ______ ＋ 名詞（識別證、核准、預約）」，沒有動詞就選 without！"
+    },
+    {
+      "id": "u03_q09",
+      "question": "Please contact the accounting office immediately ______ you notice any mistakes on your paycheck.",
+      "translation": "如果您發現薪資單上有任何錯誤，請立即聯繫會計部門。",
+      "highlightedSegments": [
+        {
+          "text": "Please contact the accounting office immediately ",
+          "type": "normal"
+        },
+        {
+          "text": "if",
+          "type": "answer",
+          "label": "連接詞(如果)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "you notice",
+          "type": "clue",
+          "label": "主詞+動詞(句子)"
+        },
+        {
+          "text": " any mistakes on your paycheck.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "if",
+          "pos": "連接詞",
+          "explain": "「如果」，後面接著完整句子 you notice any mistakes...，表示條件，正解。"
+        },
+        {
+          "key": "B",
+          "text": "during",
+          "pos": "介系詞",
+          "explain": "「在……期間」，介系詞不能接主詞＋動詞。"
+        },
+        {
+          "key": "C",
+          "text": "without",
+          "pos": "介系詞",
+          "explain": "「沒有」，介系詞不能接完整句子 you notice。"
+        },
+        {
+          "key": "D",
+          "text": "despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，介系詞不能接完整句子。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "空格後看到「you notice（主詞＋動詞）」，四個選項只有 if 是連接詞，直接秒選！"
+    },
+    {
+      "id": "u03_q10",
+      "question": "______ a tight deadline, the design team delivered all marketing posters with zero errors.",
+      "translation": "儘管期限緊迫，設計團隊仍零失誤地交出了所有行銷海報。",
+      "highlightedSegments": [
+        {
+          "text": "Despite",
+          "type": "answer",
+          "label": "介系詞(儘管)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "a tight deadline",
+          "type": "clue",
+          "label": "名詞(無動詞)"
+        },
+        {
+          "text": ", the design team delivered all marketing posters with ",
+          "type": "normal"
+        },
+        {
+          "text": "zero errors",
+          "type": "clue",
+          "label": "轉折(零失誤)"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Even though",
+          "pos": "連接詞",
+          "explain": "「雖然」，後面必須接有動詞的句子，不能只接名詞 a tight deadline。"
+        },
+        {
+          "key": "B",
+          "text": "Despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，接名詞 a tight deadline，且「期限緊迫」與「零失誤」為轉折關係，正解。"
+        },
+        {
+          "key": "C",
+          "text": "Because",
+          "pos": "連接詞",
+          "explain": "「因為」，需要接完整句子，不能接名詞。"
+        },
+        {
+          "key": "D",
+          "text": "Due to",
+          "pos": "介系詞片語",
+          "explain": "「由於」，雖然可接名詞，但「由於期限緊迫所以零失誤」邏輯相反。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "先用「沒動詞」刪掉連接詞，再用「緊迫 vs. 零失誤（轉折）」在 Despite 和 Due to 之間秒選 Despite！"
+    },
+    {
+      "id": "u03_q11",
+      "question": "Several new safety rules were introduced ______ the three-month factory renovation.",
+      "translation": "在為期三個月的工廠翻修期間，導入了多項新的安全規定。",
+      "highlightedSegments": [
+        {
+          "text": "Several new safety rules were introduced ",
+          "type": "normal"
+        },
+        {
+          "text": "during",
+          "type": "answer",
+          "label": "介系詞(期間)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the three-month factory renovation",
+          "type": "clue",
+          "label": "長名詞(無動詞)"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "while",
+          "pos": "連接詞",
+          "explain": "「當……時候」，後面必須接動詞，但 the three-month factory renovation 沒有動詞。"
+        },
+        {
+          "key": "B",
+          "text": "because",
+          "pos": "連接詞",
+          "explain": "「因為」，後面必須接完整句子。"
+        },
+        {
+          "key": "C",
+          "text": "although",
+          "pos": "連接詞",
+          "explain": "「雖然」，後面必須接完整句子。"
+        },
+        {
+          "key": "D",
+          "text": "during",
+          "pos": "介系詞",
+          "explain": "「在……期間」，後面整串只是沒有動詞的時間名詞片語，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "別被 4 個字嚇到！「the three-month factory renovation」完全沒有動詞，就是名詞 → 選 during！"
+    },
+    {
+      "id": "u03_q12",
+      "question": "______ the courier company raised its shipping rates, it remains our fastest delivery partner.",
+      "translation": "雖然這家快遞公司調漲了運費，但它仍是我們最快的配送夥伴。",
+      "highlightedSegments": [
+        {
+          "text": "Even though",
+          "type": "answer",
+          "label": "連接詞(雖然)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the courier company raised",
+          "type": "clue",
+          "label": "主詞+動詞(句子)"
+        },
+        {
+          "text": " its shipping rates, it remains our fastest delivery partner.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "Despite",
+          "pos": "介系詞",
+          "explain": "「儘管」，後面有動詞 raised，不能用介系詞 Despite。"
+        },
+        {
+          "key": "B",
+          "text": "Because of",
+          "pos": "介系詞片語",
+          "explain": "「因為」，後面不能接含有動詞的句子，且語意不合。"
+        },
+        {
+          "key": "C",
+          "text": "Even though",
+          "pos": "連接詞",
+          "explain": "「雖然、儘管」，接完整句子（主詞 company＋動詞 raised），表達轉折，正解。"
+        },
+        {
+          "key": "D",
+          "text": "Due to",
+          "pos": "介系詞片語",
+          "explain": "「由於」，只能接名詞，不能接完整句子。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "Even though 跟 although 一樣都是連接詞（接完整句子），看到後面有動詞 raised 就秒選它！"
+    }
+  ]
+}

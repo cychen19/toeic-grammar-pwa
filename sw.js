@@ -1,4 +1,4 @@
-const CACHE_NAME = "toeic-grammar-cache-v1";
+const CACHE_NAME = "toeic-grammar-cache-v2";
 const CACHE_PREFIX = "toeic-grammar-cache-";
 
 const CORE_ASSETS = [
@@ -12,7 +12,10 @@ const CORE_ASSETS = [
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./data/index.json",
-  "./data/unit_01.json"
+  "./data/unit_01.json",
+  "./data/unit_02.json",
+  "./data/unit_03.json",
+  "./data/unit_04.json"
 ];
 
 function getScopeBaseUrl() {
@@ -27,6 +30,10 @@ function isWithinScope(urlString) {
   } catch (_) {
     return false;
   }
+}
+
+function isCourseDataJson(requestUrl) {
+  return requestUrl.pathname.includes("/data/") && requestUrl.pathname.endsWith(".json");
 }
 
 self.addEventListener("install", (event) => {
@@ -83,17 +90,16 @@ self.addEventListener("fetch", (event) => {
   }
 
   const requestUrl = new URL(request.url);
-  const isDataJson = requestUrl.pathname.endsWith(".json");
 
-  if (isDataJson) {
-    // Network-first for JSON data so newly added units sync when online, with full offline fallback
+  // Network First for data/*.json: always grab latest lessons/questions when online, fallback to cache offline
+  if (isCourseDataJson(requestUrl)) {
     event.respondWith(
       (async () => {
         const cache = await caches.open(CACHE_NAME);
         try {
-          const networkResponse = await fetch(request);
+          const networkResponse = await fetch(request, { cache: "no-cache" });
           if (networkResponse && networkResponse.ok) {
-            cache.put(request, networkResponse.clone());
+            await cache.put(request, networkResponse.clone());
           }
           return networkResponse;
         } catch (_) {

@@ -1,0 +1,861 @@
+{
+  "unitId": "unit_04",
+  "title": "單元四：動詞時態與主被動（兩步判斷法）",
+  "subtitle": "抓時間字、看主詞是人還是物，動詞題不再猜心酸",
+  "lessonCards": [
+    {
+      "cardTitle": "1. 動詞題只要檢查兩件事",
+      "body": "看到四個選項都是同一個動詞的各種變形（例如 send / sent / will send / was sent），千萬不要慌！只要按順序問自己兩個超簡單問題：",
+      "bullets": [
+        "第 1 問【時間】：這件事是什麼時候發生？（過去？現在習慣？未來？還是從以前持續到現在？）",
+        "第 2 問【主動還是被動】：主詞是「自己做動作（主動）」，還是「被別人做（被動 be + p.p.）」？",
+        "兩個問題各花 2 秒，就能瞬間把錯誤選項全部劃掉！"
+      ],
+      "tip": "先抓「時間關鍵字」，再看「主詞是人還是物品」，這就是多益動詞題的萬用解法。"
+    },
+    {
+      "cardTitle": "2. 過去式、現在式與未來式（抓時間線索）",
+      "body": "多益出題老師非常佛心，幾乎都會在句尾藏一個「時間標籤」告訴你該選哪個時態：",
+      "bullets": [
+        "過去式（V-ed）線索：yesterday / last week / ... ago｜日常版：He [called] yesterday. → 多益版：The director [announced] the plan last week.（總監上週宣布了計畫）",
+        "未來式（will ＋ 原型）線索：tomorrow / next month / soon｜日常版：I [will go] tomorrow. → 多益版：Our partner [will open] a warehouse next month.（夥伴下個月將開設倉庫）",
+        "現在式（單數動詞加 -s）線索：every Monday / usually（例行公事）｜日常版：She [checks] email every day. → 多益版：The department [reviews] summaries every Monday.（部門每週一審閱摘要）"
+      ],
+      "tip": "口訣：看到 last / ago / yesterday 選過去式；看到 next / tomorrow 選 will；看到 every（每週／每天）選現在式！"
+    },
+    {
+      "cardTitle": "3. 現在完成式（have / has ＋ p.p.）超好認線索",
+      "body": "什麼時候要選 have / has ＋ 過去分詞（p.p.）？很簡單，只要這件事「從過去開始，一直持續到現在還在發生」，就用現在完成式！",
+      "bullets": [
+        "必殺線索 1：since ＋ 過去時間點（自從 2019 年起）｜日常版：I [have lived] here since 2020. → 多益版：Ms. Rivera [has worked] as head of relations since 2019.（自 2019 年起擔任主管至今）",
+        "必殺線索 2：for ＋ 一段時間（已經長達六年）｜日常版：He [has studied] English for 5 years. → 多益版：Mr. Kim [has worked] at the branch for six years and still works there today.（已在分部工作六年至今）",
+        "小提醒：主詞是單數（he / she / Ms. Rivera / the company）用 has；複數（we / they / employees）用 have。"
+      ],
+      "tip": "口訣：句尾一看到「since ＋ 年份」或「for ＋ 幾年（持續至今）」，眼睛直接鎖定 have / has + p.p.！"
+    },
+    {
+      "cardTitle": "4. 主動 vs. 被動秒判斷（看主詞＋看後面）",
+      "body": "被動語態就是「be動詞（is / are / was / were / will be）＋ 過去分詞（p.p.）」，翻成「被……」。判斷主動或被動有兩個超準線索：",
+      "bullets": [
+        "線索 1 看主詞：如果主詞是「物品／報告／房間／包裹」（不會自己動）→ 幾乎都是被動！",
+        "日常版：The room [is cleaned] every day.（房間每天被打掃）→ 多益版：All conference rooms [are cleaned] every evening.（所有會議室每晚都會被打掃）",
+        "線索 2 看空格後面：如果空格後面出現「by ＋ 某人（被誰做）」，或是後面「沒有受詞（直接接介系詞或時間）」，九成選被動！",
+        "日常版：The cake [was eaten] by Tom. → 多益版：The laptops [were sent] to the center by the IT staff.（筆電由資訊人員寄出）"
+      ],
+      "tip": "口訣：物品當主詞、空格後有 by 或沒受詞 → 選「be ＋ p.p.」被動！若空格後緊接「受詞（動作對象）」→ 選主動！"
+    },
+    {
+      "cardTitle": "5. 助動詞後面的鐵律（永遠接原型！）",
+      "body": "助動詞（就是 will / must / should / can / may）就像強力的磁鐵，它後面緊接的動詞永遠只能用「原型」，絕不能加 -s、-ed 或 -ing！",
+      "bullets": [
+        "主動時：助動詞 ＋ 原型動詞｜日常版：You must [sign] here. → 多益版：All visitors must [register] at the front desk.（所有訪客必須在櫃檯登記）",
+        "被動時：助動詞 ＋ be ＋ p.p.（因為 be 就是原型！）｜日常版：The form must [be signed]. → 多益版：All receipts must [be signed] by a manager.（所有收據必須由主管簽核）",
+        "別被前面的單數主詞騙了！即使主詞是 Any employee，只要有 should / must，動詞依然不能加 -s。"
+      ],
+      "tip": "口訣：看到 will / must / should / can 後面有空格 → 主動選「原型動詞」，被動選「be ＋ p.p.」！"
+    },
+    {
+      "cardTitle": "6. 實戰帶看示範（3 步秒殺）",
+      "body": "拿這句真題來演練：The damaged laptops ______ to the repair center by the IT staff yesterday. 選項：(A) sent (B) were sent (C) are sending (D) will send",
+      "bullets": [
+        "Step 1 抓時間字：句尾看到 yesterday（昨天）→ 立刻確認是「過去式」，直接刪掉 (C) 現在進行與 (D) 未來式。",
+        "Step 2 判斷主被動：主詞是 The damaged laptops（壞掉的筆電，不會自己寄自己），加上後面有 by the IT staff（被資訊人員）→ 確認要選「被動」。",
+        "Step 3 鎖定答案：(A) sent 是過去主動、(B) were sent 是過去被動 → 3 秒鎖定 (B) were sent！"
+      ],
+      "tip": "記住「先看時間、再看主被動、助動詞配原型」，馬上挑戰 12 題實戰測驗吧！"
+    }
+  ],
+  "questions": [
+    {
+      "id": "u04_q01",
+      "question": "The sales director ______ the new pricing strategy at last week's quarterly meeting.",
+      "translation": "業務總監在上週的季度會議上宣布了新的定價策略。",
+      "highlightedSegments": [
+        {
+          "text": "The sales director ",
+          "type": "normal"
+        },
+        {
+          "text": "announced",
+          "type": "answer",
+          "label": "過去式主動"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the new pricing strategy",
+          "type": "clue",
+          "label": "有受詞(主動)"
+        },
+        {
+          "text": " at ",
+          "type": "normal"
+        },
+        {
+          "text": "last week's",
+          "type": "clue",
+          "label": "過去時間"
+        },
+        {
+          "text": " quarterly meeting.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "announces",
+          "pos": "現在式動詞",
+          "explain": "「宣布」，句中有明確過去時間 last week's，不能用現在式。"
+        },
+        {
+          "key": "B",
+          "text": "announced",
+          "pos": "過去式動詞",
+          "explain": "「宣布了」，搭配過去時間 last week's 且主詞主動做出動作，正解。"
+        },
+        {
+          "key": "C",
+          "text": "will announce",
+          "pos": "未來式動詞",
+          "explain": "「將會宣布」，與過去時間 last week's 互相衝突。"
+        },
+        {
+          "key": "D",
+          "text": "announcing",
+          "pos": "現在分詞",
+          "explain": "少了 be 動詞，單獨放 -ing 無法當作句子的主要動詞。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "看到明確過去時間（last week / yesterday / ago），直接選過去式動詞！"
+    },
+    {
+      "id": "u04_q02",
+      "question": "Our logistics partner ______ a new warehouse near the airport next month.",
+      "translation": "我們的物流合作夥伴下個月將在機場附近開設一座新倉庫。",
+      "highlightedSegments": [
+        {
+          "text": "Our logistics partner ",
+          "type": "normal"
+        },
+        {
+          "text": "will open",
+          "type": "answer",
+          "label": "未來式主動"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "a new warehouse",
+          "type": "clue",
+          "label": "有受詞(主動)"
+        },
+        {
+          "text": " near the airport ",
+          "type": "normal"
+        },
+        {
+          "text": "next month",
+          "type": "clue",
+          "label": "未來時間"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "opened",
+          "pos": "過去式動詞",
+          "explain": "「開設了」，與未來時間 next month 衝突。"
+        },
+        {
+          "key": "B",
+          "text": "was opened",
+          "pos": "過去式被動",
+          "explain": "「被開設」，時態是過去且為被動，後面不能直接接受詞 a new warehouse。"
+        },
+        {
+          "key": "C",
+          "text": "has opened",
+          "pos": "現在完成式",
+          "explain": "「已經開設」，不能搭配明確的未來時間 next month。"
+        },
+        {
+          "key": "D",
+          "text": "will open",
+          "pos": "未來式動詞",
+          "explain": "「將開設」，呼應未來時間 next month，且後面有受詞 a new warehouse 用主動，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "句尾看到 next month / next week / tomorrow，優先鎖定未來式「will ＋ 原型動詞」。"
+    },
+    {
+      "id": "u04_q03",
+      "question": "Ms. Rivera ______ as the head of customer relations since 2019.",
+      "translation": "里維拉女士自 2019 年起一直擔任客戶關係主管至今。",
+      "highlightedSegments": [
+        {
+          "text": "Ms. Rivera",
+          "type": "clue",
+          "label": "單數主詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "has worked",
+          "type": "answer",
+          "label": "現在完成式"
+        },
+        {
+          "text": " as the head of customer relations ",
+          "type": "normal"
+        },
+        {
+          "text": "since 2019",
+          "type": "clue",
+          "label": "自從過去至今"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "works",
+          "pos": "現在式動詞",
+          "explain": "「工作」，現在簡單式無法搭配「since 2019（從過去持續至今）」。"
+        },
+        {
+          "key": "B",
+          "text": "worked",
+          "pos": "過去式動詞",
+          "explain": "「工作過」，過去式只表示過去某時間點結束的事，不搭配 since 2019。"
+        },
+        {
+          "key": "C",
+          "text": "has worked",
+          "pos": "現在完成式",
+          "explain": "「一直工作至今」，搭配單數主詞 Ms. Rivera 與時間線索 since 2019，正解。"
+        },
+        {
+          "key": "D",
+          "text": "will work",
+          "pos": "未來式動詞",
+          "explain": "「將會工作」，與從過去開始的 since 2019 衝突。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「since ＋ 過去年份（since 2019）」，99% 選現在完成式 have / has + p.p.！"
+    },
+    {
+      "id": "u04_q04",
+      "question": "All visitors must ______ at the front desk before entering the office building.",
+      "translation": "所有訪客在進入辦公大樓前，必須先在櫃檯登記。",
+      "highlightedSegments": [
+        {
+          "text": "All visitors ",
+          "type": "normal"
+        },
+        {
+          "text": "must",
+          "type": "clue",
+          "label": "助動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "register",
+          "type": "answer",
+          "label": "缺原型動詞"
+        },
+        {
+          "text": " at the front desk before entering the office building.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "register",
+          "pos": "原型動詞",
+          "explain": "「登記」，助動詞 must 後面永遠接原型動詞，正解。"
+        },
+        {
+          "key": "B",
+          "text": "registers",
+          "pos": "第三人稱單數動詞",
+          "explain": "助動詞 must 後面的動詞不能加 -s。"
+        },
+        {
+          "key": "C",
+          "text": "registered",
+          "pos": "過去式/分詞",
+          "explain": "助動詞 must 後面不能直接接過去式 -ed。"
+        },
+        {
+          "key": "D",
+          "text": "registering",
+          "pos": "動名詞/現在分詞",
+          "explain": "助動詞 must 後面不能直接接 -ing。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "看到助動詞（must / should / will / can），後面緊接空格且為主動動作 → 秒選原型動詞！"
+    },
+    {
+      "id": "u04_q05",
+      "question": "The damaged laptops ______ to the repair center by the IT staff yesterday afternoon.",
+      "translation": "這些損壞的筆記型電腦昨天下午已由資訊人員送往維修中心。",
+      "highlightedSegments": [
+        {
+          "text": "The damaged laptops",
+          "type": "clue",
+          "label": "物品主詞(複數)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "were sent",
+          "type": "answer",
+          "label": "過去式被動"
+        },
+        {
+          "text": " to the repair center ",
+          "type": "normal"
+        },
+        {
+          "text": "by the IT staff",
+          "type": "clue",
+          "label": "by+某人(被動)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "yesterday afternoon",
+          "type": "clue",
+          "label": "過去時間"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "sent",
+          "pos": "過去式主動",
+          "explain": "「寄送了」，筆電是物品，不會自己把別人寄出去，必須用被動。"
+        },
+        {
+          "key": "B",
+          "text": "were sent",
+          "pos": "過去式被動",
+          "explain": "「被送往」，符合複數物品主詞 laptops、by 被動線索與過去時間 yesterday，正解。"
+        },
+        {
+          "key": "C",
+          "text": "are sending",
+          "pos": "現在進行主動",
+          "explain": "「正在寄送」，既不是過去式也不是被動，兩者皆錯。"
+        },
+        {
+          "key": "D",
+          "text": "will send",
+          "pos": "未來式主動",
+          "explain": "「將會寄送」，與過去時間 yesterday 衝突且非被動。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "「物品主詞 ＋ by 某人 ＋ yesterday」三個線索疊滿 → 過去式被動 were sent 秒殺！"
+    },
+    {
+      "id": "u04_q06",
+      "question": "The accounting department ______ weekly expense summaries every Monday morning.",
+      "translation": "會計部門每週一早上都會審閱每週費用摘要。",
+      "highlightedSegments": [
+        {
+          "text": "The accounting department",
+          "type": "clue",
+          "label": "單數主詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "reviews",
+          "type": "answer",
+          "label": "現在式(加s)"
+        },
+        {
+          "text": " weekly expense summaries ",
+          "type": "normal"
+        },
+        {
+          "text": "every Monday morning",
+          "type": "clue",
+          "label": "例行習慣"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "reviewed",
+          "pos": "過去式動詞",
+          "explain": "「審閱過」，every Monday morning 表示現在固定慣例，不用過去式。"
+        },
+        {
+          "key": "B",
+          "text": "is reviewed",
+          "pos": "現在式被動",
+          "explain": "「被審閱」，後面有受詞 weekly expense summaries，這裡是部門主動審閱摘要。"
+        },
+        {
+          "key": "C",
+          "text": "has reviewed",
+          "pos": "現在完成式",
+          "explain": "「已經審閱」，不用來描述每週固定重複的慣例。"
+        },
+        {
+          "key": "D",
+          "text": "reviews",
+          "pos": "現在式動詞",
+          "explain": "「審閱」，例行公事用現在簡單式，且單數主詞 department 動詞要加 -s，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "看到「every Monday / every month / regularly」代表固定例行公事 → 選現在簡單式（單數加 -s）！"
+    },
+    {
+      "id": "u04_q07",
+      "question": "Mr. Kim ______ at the Busan branch for six years and still manages the export team today.",
+      "translation": "金先生已經在釜山分部工作了六年，至今仍管理著出口團隊。",
+      "highlightedSegments": [
+        {
+          "text": "Mr. Kim",
+          "type": "clue",
+          "label": "單數主詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "has worked",
+          "type": "answer",
+          "label": "現在完成式"
+        },
+        {
+          "text": " at the Busan branch ",
+          "type": "normal"
+        },
+        {
+          "text": "for six years",
+          "type": "clue",
+          "label": "持續一段時間"
+        },
+        {
+          "text": " and ",
+          "type": "normal"
+        },
+        {
+          "text": "still",
+          "type": "clue",
+          "label": "至今仍在"
+        },
+        {
+          "text": " manages the export team today.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "works",
+          "pos": "現在式動詞",
+          "explain": "「工作」，現在簡單式無法搭配「for six years（長達六年至今）」。"
+        },
+        {
+          "key": "B",
+          "text": "will work",
+          "pos": "未來式動詞",
+          "explain": "「將會工作」，與後面 still manages today（至今仍管理）不符。"
+        },
+        {
+          "key": "C",
+          "text": "has worked",
+          "pos": "現在完成式",
+          "explain": "「已經工作了」，表示從六年前一直持續到現在，搭配單數主詞 Mr. Kim 用 has worked，正解。"
+        },
+        {
+          "key": "D",
+          "text": "was worked",
+          "pos": "過去式被動",
+          "explain": "work 在此為「任職、工作」，不能用被動語態。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「for ＋ 一段時間（for six years）」且動作持續到現在 → 選現在完成式 has / have + p.p.！"
+    },
+    {
+      "id": "u04_q08",
+      "question": "All conference rooms on the second floor ______ every evening after business hours.",
+      "translation": "二樓的所有會議室每天晚上在營業時間結束後都會進行清潔。",
+      "highlightedSegments": [
+        {
+          "text": "All conference rooms",
+          "type": "clue",
+          "label": "物品主詞(複數)"
+        },
+        {
+          "text": " on the second floor ",
+          "type": "normal"
+        },
+        {
+          "text": "are cleaned",
+          "type": "answer",
+          "label": "現在式被動"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "every evening",
+          "type": "clue",
+          "label": "每天例行(無受詞)"
+        },
+        {
+          "text": " after business hours.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "are cleaned",
+          "pos": "現在式被動",
+          "explain": "「被打掃」，複數物品主詞 rooms ＋ 每天例行 every evening，用現在被動 are cleaned，正解。"
+        },
+        {
+          "key": "B",
+          "text": "clean",
+          "pos": "現在式主動",
+          "explain": "「打掃」，會議室不會自己打掃自己，且後面也沒有受詞。"
+        },
+        {
+          "key": "C",
+          "text": "cleaned",
+          "pos": "過去式主動",
+          "explain": "「打掃了」，既非例行現在式，也不是被動語態。"
+        },
+        {
+          "key": "D",
+          "text": "have cleaned",
+          "pos": "現在完成主動",
+          "explain": "「已經打掃」，主動語態且不搭配 every evening。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "會議室（物品）不能自己動＋後面沒受詞＋every evening 例行公事 → 選現在式被動 are cleaned！"
+    },
+    {
+      "id": "u04_q09",
+      "question": "The updated employee handbook ______ to every staff member via email next Friday.",
+      "translation": "更新後的員工手冊將於下週五透過電子郵件寄送給每位員工。",
+      "highlightedSegments": [
+        {
+          "text": "The updated employee handbook",
+          "type": "clue",
+          "label": "物品主詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "will be sent",
+          "type": "answer",
+          "label": "未來式被動"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "to every staff member",
+          "type": "clue",
+          "label": "介系詞(無受詞)"
+        },
+        {
+          "text": " via email ",
+          "type": "normal"
+        },
+        {
+          "text": "next Friday",
+          "type": "clue",
+          "label": "未來時間"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "will send",
+          "pos": "未來式主動",
+          "explain": "「將會寄送」，員工手冊是文件，不能自己主動寄東西，後面也沒有受詞。"
+        },
+        {
+          "key": "B",
+          "text": "sending",
+          "pos": "現在分詞",
+          "explain": "缺乏助動詞或 be 動詞，無法當主要動詞。"
+        },
+        {
+          "key": "C",
+          "text": "has sent",
+          "pos": "現在完成主動",
+          "explain": "「已經寄送」，時態與 next Friday 衝突且為主動。"
+        },
+        {
+          "key": "D",
+          "text": "will be sent",
+          "pos": "未來式被動",
+          "explain": "「將被寄送」，未來時間 next Friday ＋ 物品主詞被動「will be ＋ p.p.」，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "「物品當主詞 ＋ 未來時間（next Friday）」＝ 未來式被動「will be ＋ p.p.」！"
+    },
+    {
+      "id": "u04_q10",
+      "question": "Any employee requesting paid leave should ______ the online form at least five days in advance.",
+      "translation": "任何申請帶薪休假的員工，都應該至少提前五天提交線上申請表。",
+      "highlightedSegments": [
+        {
+          "text": "Any employee requesting paid leave ",
+          "type": "normal"
+        },
+        {
+          "text": "should",
+          "type": "clue",
+          "label": "助動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "submit",
+          "type": "answer",
+          "label": "缺原型動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the online form",
+          "type": "clue",
+          "label": "有受詞(主動)"
+        },
+        {
+          "text": " at least five days in advance.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "submit",
+          "pos": "原型動詞",
+          "explain": "「提交」，助動詞 should 後面永遠接原型動詞，即使主詞是單數也不加 -s，正解。"
+        },
+        {
+          "key": "B",
+          "text": "submits",
+          "pos": "第三人稱單數動詞",
+          "explain": "常見陷阱！雖然前面主詞是單數 Any employee，但 should 後面絕不能加 -s。"
+        },
+        {
+          "key": "C",
+          "text": "submitted",
+          "pos": "過去式/分詞",
+          "explain": "助動詞 should 後面不能直接接過去式 -ed。"
+        },
+        {
+          "key": "D",
+          "text": "submitting",
+          "pos": "動名詞/現在分詞",
+          "explain": "助動詞 should 後面不能直接接 -ing。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "不管主詞多長或是不是單數，只要看到助動詞（should / must / can / will），後面一律接原型動詞！"
+    },
+    {
+      "id": "u04_q11",
+      "question": "The board of directors ______ the merger proposal during a special session two weeks ago.",
+      "translation": "董事會在兩週前的特別會議上批准了這項合併提案。",
+      "highlightedSegments": [
+        {
+          "text": "The board of directors ",
+          "type": "normal"
+        },
+        {
+          "text": "approved",
+          "type": "answer",
+          "label": "過去式主動"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "the merger proposal",
+          "type": "clue",
+          "label": "有受詞(主動)"
+        },
+        {
+          "text": " during a special session ",
+          "type": "normal"
+        },
+        {
+          "text": "two weeks ago",
+          "type": "clue",
+          "label": "過去時間"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "approves",
+          "pos": "現在式動詞",
+          "explain": "「批准」，句尾有明確過去時間 two weeks ago，不能用現在式。"
+        },
+        {
+          "key": "B",
+          "text": "approved",
+          "pos": "過去式主動",
+          "explain": "「批准了」，搭配過去時間 two weeks ago，且後面有受詞 the merger proposal 用主動，正解。"
+        },
+        {
+          "key": "C",
+          "text": "was approved",
+          "pos": "過去式被動",
+          "explain": "「被批准」，後面緊接受詞 the merger proposal，不能用被動語態。"
+        },
+        {
+          "key": "D",
+          "text": "will approve",
+          "pos": "未來式動詞",
+          "explain": "「將會批准」，與過去時間 two weeks ago 衝突。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "遇到過去時間（two weeks ago）又同時出現 approved 與 was approved：看空格後有受詞（proposal）就選主動 approved！"
+    },
+    {
+      "id": "u04_q12",
+      "question": "All expense receipts must ______ by a department manager before payment is issued.",
+      "translation": "所有費用收據在核發款項前，都必須經過部門主管簽核。",
+      "highlightedSegments": [
+        {
+          "text": "All expense receipts",
+          "type": "clue",
+          "label": "物品主詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "must",
+          "type": "clue",
+          "label": "助動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "be signed",
+          "type": "answer",
+          "label": "助動詞+被動"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "by a department manager",
+          "type": "clue",
+          "label": "by+某人(被動)"
+        },
+        {
+          "text": " before payment is issued.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "sign",
+          "pos": "原型主動",
+          "explain": "「簽名」，收據（receipts）不會自己簽名，而且後面有 by a department manager，必須用被動。"
+        },
+        {
+          "key": "B",
+          "text": "signed",
+          "pos": "過去式/分詞",
+          "explain": "助動詞 must 後面不能直接接過去分詞 signed，一定要補上原型 be。"
+        },
+        {
+          "key": "C",
+          "text": "be signed",
+          "pos": "被動 (be + p.p.)",
+          "explain": "「被簽核」，助動詞 must 後面配原型 be ＋ p.p.，表示收據必須由主管簽署，正解。"
+        },
+        {
+          "key": "D",
+          "text": "signing",
+          "pos": "現在分詞",
+          "explain": "助動詞 must 後面不能直接接 -ing。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「物品主詞 ＋ must / should / will ＋ ______ ＋ by 某人」，秒選「be ＋ p.p.」！千萬別漏掉 be！"
+    }
+  ]
+}

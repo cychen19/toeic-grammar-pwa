@@ -1,6 +1,6 @@
 {
   "appTitle": "多益文法微課程",
-  "version": "1.0",
+  "version": "2.0",
   "units": [
     {
       "unitId": "unit_01",
@@ -9,8 +9,38 @@
       "title": "單元一：詞性辨識（最穩搶分題）",
       "subtitle": "不用看懂整句，看空格前後 2 個字就秒殺",
       "file": "./data/unit_01.json",
-      "lessonCount": 2,
-      "questionCount": 3
+      "lessonCount": 6,
+      "questionCount": 12
+    },
+    {
+      "unitId": "unit_02",
+      "order": 2,
+      "tag": "位置秒選",
+      "title": "單元二：代名詞格位（看位置秒選）",
+      "subtitle": "主格、受格、所有格、反身代名詞，記住位置就送分",
+      "file": "./data/unit_02.json",
+      "lessonCount": 5,
+      "questionCount": 12
+    },
+    {
+      "unitId": "unit_03",
+      "order": 3,
+      "tag": "高頻對照",
+      "title": "單元三：連接詞 vs. 介系詞（二選一必考題）",
+      "subtitle": "中文意思一模一樣！只看後面有沒有動詞就秒解",
+      "file": "./data/unit_03.json",
+      "lessonCount": 5,
+      "questionCount": 12
+    },
+    {
+      "unitId": "unit_04",
+      "order": 4,
+      "tag": "核心動詞",
+      "title": "單元四：動詞時態與主被動（兩步判斷法）",
+      "subtitle": "抓時間字、看主詞是人還是物，動詞題不再猜心酸",
+      "file": "./data/unit_04.json",
+      "lessonCount": 6,
+      "questionCount": 12
     }
   ]
 }

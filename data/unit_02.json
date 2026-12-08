@@ -1,0 +1,818 @@
+{
+  "unitId": "unit_02",
+  "title": "單元二：代名詞格位（看位置秒選）",
+  "subtitle": "主格、受格、所有格、反身代名詞，記住位置就送分",
+  "lessonCards": [
+    {
+      "cardTitle": "1. 代名詞就是「你我他」的替身",
+      "body": "英文不喜歡一直重複同一個人名或公司名，所以會用代名詞（你、我、他、它、他們）當替身。同一家族會依「站在句子的哪個位置」變身成 5 種樣子：",
+      "bullets": [
+        "「我」家族：I（主格）→ me（受格）→ my（所有格）→ mine（我的東西）→ myself（我自己）",
+        "「他們」家族：they（主格）→ them（受格）→ their（所有格）→ theirs（他們的東西）→ themselves（他們自己）",
+        "「我們」家族：we（主格）→ us（受格）→ our（所有格）→ ours（我們的東西）→ ourselves（我們自己）",
+        "「他／她／它」：he / him / his / himself；she / her / her / herself；it / it / its / itself"
+      ],
+      "tip": "看到四個選項都是同一組「你我他」（例如 they / them / their / themselves），代表這題只考「空格位置」，不用硬背艱深單字！"
+    },
+    {
+      "cardTitle": "2. 主格（動作主角）vs. 受格（被動作影響）",
+      "body": "分辨主格和受格超級簡單，只要看空格站在「動詞／介系詞」的前面還是後面：",
+      "bullets": [
+        "主格（I / he / she / we / they）：站在「動詞前面」當發起動作的主角。",
+        "主格對照｜日常版：[She] likes tea.（她喜歡茶）→ 多益版：because [she] speaks fluent Japanese.（因為她說一口流利日語）",
+        "受格（me / him / her / us / them）：站在「動詞後面」或「介系詞（就是 to / for / with / at）後面」。",
+        "受格對照｜日常版：Call [them] now.（現在打給他們）→ 多益版：Please ask [them] to call the support center.（請通知他們致電客服中心）"
+      ],
+      "tip": "口訣：動詞「前面」當主角選主格；動詞或介系詞（to / for / with）「後面」選受格！"
+    },
+    {
+      "cardTitle": "3. 所有格（後面必接名詞）vs. 所有格代名詞",
+      "body": "所有格（就是 my / his / her / its / our / their）翻成「某某的」，後面「一定要緊接一個名詞」，不能單獨結尾！如果後面沒名詞、想表達「我們的／他們的東西」，就要用所有格代名詞（ours / theirs）。",
+      "bullets": [
+        "所有格＋名詞｜日常版：show [their] tickets（出示他們的票）→ 多益版：present [their] boarding passes（出示他們的登機證）",
+        "特別小心 its（它的）vs. it's（= it is）：看到名詞前面要選沒有撇號的 its！",
+        "所有格代名詞（後面不接名詞）｜日常版：Your bag is bigger than [ours].（你的包比我們的大）→ 多益版：Your report is shorter than [ours].（你的報告比我們的短）"
+      ],
+      "tip": "口訣：空格後面「有名詞」→ 選所有格（their / our / its）；空格後面「沒名詞且在比較兩者」→ 選所有格代名詞（theirs / ours）！"
+    },
+    {
+      "cardTitle": "4. 反身代名詞（-self / -selves）的 3 大線索",
+      "body": "反身代名詞（就是 myself / himself / herself / themselves）專門用來表示「自己、親自」，在多益裡最常出現這三種固定用法：",
+      "bullets": [
+        "用法 1「by ＋ 反身代名詞」＝ 獨自、靠自己｜日常版：He did it by [himself].（他自己做的）→ 多益版：The intern finished the report by [himself].（實習生獨自完成報告）",
+        "用法 2 放在主詞後面強調「親自」｜日常版：The boss [himself] cooked.（老闆親自下廚）→ 多益版：The CEO [himself] greeted every guest.（執行長親自迎接每位賓客）",
+        "用法 3 主詞跟受詞是同一群人｜多益必背：Employees should familiarize [themselves] with the policy.（員工應該讓自己熟悉這項政策）"
+      ],
+      "tip": "口訣：看到空格前面是 by（表示獨自完成），或是主詞自己對自己做動作，直接選 -self / -selves！"
+    },
+    {
+      "cardTitle": "5. 實戰帶看示範（3 步秒殺）",
+      "body": "拿這句真題來演練：All passengers must present ______ boarding passes at the gate. 選項：(A) they (B) them (C) their (D) themselves",
+      "bullets": [
+        "Step 1 看選項：they / them / their / themselves 全部是「他們」家族 → 確認這題考代名詞位置。",
+        "Step 2 盯空格後面：空格後面緊接著名詞 boarding passes（登機證）→ 想想中文要說「『他們的』登機證」。",
+        "Step 3 排除錯誤：(A) they 主格、(B) them 受格、(D) themselves 反身代名詞都不能直接修飾後面的名詞 → 唯一所有格 (C) their 秒殺正解！"
+      ],
+      "tip": "解代名詞題只要看空格「前面有沒有動詞/介系詞、後面有沒有名詞」，12 題練習開始吧！"
+    }
+  ],
+  "questions": [
+    {
+      "id": "u02_q01",
+      "question": "All passengers must present ______ boarding passes at the gate before departure.",
+      "translation": "所有乘客在起飛前必須在登機門出示他們的登機證。",
+      "highlightedSegments": [
+        {
+          "text": "All passengers must present ",
+          "type": "normal"
+        },
+        {
+          "text": "their",
+          "type": "answer",
+          "label": "缺所有格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "boarding passes",
+          "type": "clue",
+          "label": "後面有名詞"
+        },
+        {
+          "text": " at the gate before departure.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "they",
+          "pos": "主格",
+          "explain": "「他們」，主格只能放在動詞前面當主角，不能修飾名詞。"
+        },
+        {
+          "key": "B",
+          "text": "them",
+          "pos": "受格",
+          "explain": "「他們（受詞）」，後面已有受詞 boarding passes，不能再放受格。"
+        },
+        {
+          "key": "C",
+          "text": "their",
+          "pos": "所有格",
+          "explain": "「他們的」，接在名詞 boarding passes 前面表示「他們的登機證」，正解。"
+        },
+        {
+          "key": "D",
+          "text": "themselves",
+          "pos": "反身代名詞",
+          "explain": "「他們自己」，不能放在名詞前面當「他們的」使用。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "空格後面緊接著名詞（boarding passes）時，前面需要「誰的」→ 直接選所有格 their。"
+    },
+    {
+      "id": "u02_q02",
+      "question": "Ms. Park will attend the Tokyo trade show because ______ speaks fluent Japanese.",
+      "translation": "朴小姐將參加東京貿易展，因為她能說一口流利的日語。",
+      "highlightedSegments": [
+        {
+          "text": "Ms. Park will attend the Tokyo trade show ",
+          "type": "normal"
+        },
+        {
+          "text": "because",
+          "type": "clue",
+          "label": "接新句子"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "she",
+          "type": "answer",
+          "label": "缺主格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "speaks",
+          "type": "clue",
+          "label": "動詞"
+        },
+        {
+          "text": " fluent Japanese.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "she",
+          "pos": "主格",
+          "explain": "「她」，放在動詞 speaks 前面當主詞，指前面的 Ms. Park，正解。"
+        },
+        {
+          "key": "B",
+          "text": "her",
+          "pos": "受格/所有格",
+          "explain": "「她（受格）／她的」，不能放在動詞前面當句子的主詞。"
+        },
+        {
+          "key": "C",
+          "text": "hers",
+          "pos": "所有格代名詞",
+          "explain": "「她的東西」，東西不會說日語，語意與文法皆不合。"
+        },
+        {
+          "key": "D",
+          "text": "herself",
+          "pos": "反身代名詞",
+          "explain": "「她自己」，反身代名詞不能單獨當主詞使用。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "看到「連接詞(because) ＋ ______ ＋ 動詞(speaks)」，動詞前面缺主角，直接選主格。"
+    },
+    {
+      "id": "u02_q03",
+      "question": "If customers have questions about delivery dates, please ask ______ to call the support center.",
+      "translation": "如果客戶對交貨日期有疑問，請通知他們致電客服中心。",
+      "highlightedSegments": [
+        {
+          "text": "If customers have questions about delivery dates, please ",
+          "type": "normal"
+        },
+        {
+          "text": "ask",
+          "type": "clue",
+          "label": "動詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "them",
+          "type": "answer",
+          "label": "缺受格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "to call",
+          "type": "clue",
+          "label": "後面是動作"
+        },
+        {
+          "text": " the support center.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "they",
+          "pos": "主格",
+          "explain": "「他們」，動詞 ask 後面要接受詞，不能放主格 they。"
+        },
+        {
+          "key": "B",
+          "text": "them",
+          "pos": "受格",
+          "explain": "「他們（受詞）」，符合「ask ＋ 受格 ＋ to V（請某人做某事）」，正解。"
+        },
+        {
+          "key": "C",
+          "text": "their",
+          "pos": "所有格",
+          "explain": "「他們的」，後面是 to call 而不是名詞，不能用所有格。"
+        },
+        {
+          "key": "D",
+          "text": "theirs",
+          "pos": "所有格代名詞",
+          "explain": "「他們的東西」，這裡是指通知「客戶（人）」打電話，不是通知東西。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "看到動詞（ask / tell / help）後面緊接空格且後面沒名詞，就選受格（them / him / her）。"
+    },
+    {
+      "id": "u02_q04",
+      "question": "The new intern finished the entire marketing report by ______ without asking for help.",
+      "translation": "這位新實習生沒有尋求協助，獨自完成了整份行銷報告。",
+      "highlightedSegments": [
+        {
+          "text": "The new intern finished the entire marketing report ",
+          "type": "normal"
+        },
+        {
+          "text": "by",
+          "type": "clue",
+          "label": "by+自己=獨自"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "himself",
+          "type": "answer",
+          "label": "缺反身代名詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "without asking for help",
+          "type": "clue",
+          "label": "沒有求助"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "he",
+          "pos": "主格",
+          "explain": "「他」，介系詞 by 後面絕對不能放主格。"
+        },
+        {
+          "key": "B",
+          "text": "him",
+          "pos": "受格",
+          "explain": "「他（受格）」，by him 是「在他旁邊」，無法表達「獨自完成」。"
+        },
+        {
+          "key": "C",
+          "text": "his",
+          "pos": "所有格",
+          "explain": "「他的」，後面沒有接名詞，無法單獨使用。"
+        },
+        {
+          "key": "D",
+          "text": "himself",
+          "pos": "反身代名詞",
+          "explain": "「他自己」，by himself 為固定片語「獨自一人」，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "多益高頻片語：by myself / by himself / by themselves ＝「獨自、靠自己完成」。"
+    },
+    {
+      "id": "u02_q05",
+      "question": "The electronics company recently expanded ______ warranty coverage from one year to three years.",
+      "translation": "這家電子公司最近將它的保固範圍從一年延長到三年。",
+      "highlightedSegments": [
+        {
+          "text": "The electronics company recently expanded ",
+          "type": "normal"
+        },
+        {
+          "text": "its",
+          "type": "answer",
+          "label": "缺所有格(無撇號)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "warranty coverage",
+          "type": "clue",
+          "label": "名詞片語"
+        },
+        {
+          "text": " from one year to three years.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "it",
+          "pos": "主格/受格",
+          "explain": "「它」，不能放在名詞 warranty coverage 前面表示「它的」。"
+        },
+        {
+          "key": "B",
+          "text": "its",
+          "pos": "所有格",
+          "explain": "「它的」，修飾名詞 warranty coverage（它的保固範圍），正解。"
+        },
+        {
+          "key": "C",
+          "text": "itself",
+          "pos": "反身代名詞",
+          "explain": "「它自己」，不能修飾後面的名詞片語。"
+        },
+        {
+          "key": "D",
+          "text": "it's",
+          "pos": "縮寫 (it is)",
+          "explain": "「它是」，多益經典陷阱！放進去會多出一個動詞 is，文法錯誤。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "分清楚：its（沒有撇號）才是所有格「它的」；it's 等於 it is，不能當所有格！"
+    },
+    {
+      "id": "u02_q06",
+      "question": "The client emailed the signed contract to ______ before the noon deadline.",
+      "translation": "客戶在中午前截止期限前，將簽好名的合約寄給了我們。",
+      "highlightedSegments": [
+        {
+          "text": "The client emailed the signed contract ",
+          "type": "normal"
+        },
+        {
+          "text": "to",
+          "type": "clue",
+          "label": "介系詞"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "us",
+          "type": "answer",
+          "label": "缺受格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "before",
+          "type": "clue",
+          "label": "後面換介系詞"
+        },
+        {
+          "text": " the noon deadline.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "us",
+          "pos": "受格",
+          "explain": "「我們（受詞）」，接在介系詞 to 後面表示「寄給我們」，正解。"
+        },
+        {
+          "key": "B",
+          "text": "we",
+          "pos": "主格",
+          "explain": "「我們」，介系詞 to 後面不能放主格 we。"
+        },
+        {
+          "key": "C",
+          "text": "our",
+          "pos": "所有格",
+          "explain": "「我們的」，後面沒有名詞可以讓 our 修飾。"
+        },
+        {
+          "key": "D",
+          "text": "ourselves",
+          "pos": "反身代名詞",
+          "explain": "「我們自己」，主詞是 The client（客戶）而非我們，不能用 ourselves。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "介系詞（to / for / with / from）後面緊接代名詞且後面沒名詞時，直接選受格（us / them / him）。"
+    },
+    {
+      "id": "u02_q07",
+      "question": "Your department's budget report is much shorter than ______, which includes five regional offices.",
+      "translation": "你們部門的預算報告比我們的（報告）短很多，因為我們的包含五個地區辦事處。",
+      "highlightedSegments": [
+        {
+          "text": "Your department's ",
+          "type": "normal"
+        },
+        {
+          "text": "budget report",
+          "type": "clue",
+          "label": "被比較的名詞"
+        },
+        {
+          "text": " is much shorter ",
+          "type": "normal"
+        },
+        {
+          "text": "than",
+          "type": "clue",
+          "label": "比(後面沒名詞)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "ours",
+          "type": "answer",
+          "label": "所有格代名詞"
+        },
+        {
+          "text": ", which includes five regional offices.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "we",
+          "pos": "主格",
+          "explain": "「我們」，不能拿「預算報告」跟「人（我們）」做比較。"
+        },
+        {
+          "key": "B",
+          "text": "us",
+          "pos": "受格",
+          "explain": "「我們（受格）」，同樣是指人，與前面的 budget report 比較對象不對等。"
+        },
+        {
+          "key": "C",
+          "text": "our",
+          "pos": "所有格",
+          "explain": "「我們的」，後面沒有接名詞 report，our 不能單獨結尾。"
+        },
+        {
+          "key": "D",
+          "text": "ours",
+          "pos": "所有格代名詞",
+          "explain": "「我們的（報告）」，等於 our budget report，用來避免重複名詞，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "看到比較級「than ______」且空格後面沒有名詞時，選所有格代名詞（ours / theirs / hers）。"
+    },
+    {
+      "id": "u02_q08",
+      "question": "The CEO ______ greeted every guest at the entrance of the annual awards ceremony.",
+      "translation": "執行長親自在年度頒獎典禮的入口迎接每一位賓客。",
+      "highlightedSegments": [
+        {
+          "text": "The CEO",
+          "type": "clue",
+          "label": "主詞已經有了"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "himself",
+          "type": "answer",
+          "label": "強調「親自」"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "greeted",
+          "type": "clue",
+          "label": "動詞"
+        },
+        {
+          "text": " every guest at the entrance of the annual awards ceremony.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "he",
+          "pos": "主格",
+          "explain": "「他」，前面已經有主詞 The CEO，不能再放一個主格 he。"
+        },
+        {
+          "key": "B",
+          "text": "him",
+          "pos": "受格",
+          "explain": "「他（受格）」，不能夾在主詞與動詞之間。"
+        },
+        {
+          "key": "C",
+          "text": "himself",
+          "pos": "反身代名詞",
+          "explain": "「他親自」，放在主詞後面用來強調「執行長親自迎接」，正解。"
+        },
+        {
+          "key": "D",
+          "text": "his",
+          "pos": "所有格",
+          "explain": "「他的」，後面是動詞 greeted 而不是名詞，不能用所有格。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "主詞已經完整、空格夾在「主詞 ＋ ______ ＋ 動詞」中間時，選反身代名詞表達「親自」。"
+    },
+    {
+      "id": "u02_q09",
+      "question": "After the technicians repair the printing machine, ______ will test its color accuracy.",
+      "translation": "在技師修好影印機之後，他們將會測試它的色彩準確度。",
+      "highlightedSegments": [
+        {
+          "text": "After ",
+          "type": "normal"
+        },
+        {
+          "text": "the technicians",
+          "type": "clue",
+          "label": "複數(技師們)"
+        },
+        {
+          "text": " repair the printing machine, ",
+          "type": "normal"
+        },
+        {
+          "text": "they",
+          "type": "answer",
+          "label": "缺主格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "will test",
+          "type": "clue",
+          "label": "助動詞+動詞"
+        },
+        {
+          "text": " its color accuracy.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "they",
+          "pos": "主格",
+          "explain": "「他們」，放在 will test 前面當主要子句的主詞，呼應前面的 technicians，正解。"
+        },
+        {
+          "key": "B",
+          "text": "them",
+          "pos": "受格",
+          "explain": "「他們（受格）」，不能放在動詞前面當主詞。"
+        },
+        {
+          "key": "C",
+          "text": "their",
+          "pos": "所有格",
+          "explain": "「他們的」，後面沒有名詞，無法當主詞。"
+        },
+        {
+          "key": "D",
+          "text": "theirs",
+          "pos": "所有格代名詞",
+          "explain": "「他們的東西」，東西無法執行測試（will test）動作。"
+        }
+      ],
+      "answer": "A",
+      "takeaway": "逗號後面開新主句，空格在「will ＋ 動詞」前面 → 缺主詞，立刻選主格 they！"
+    },
+    {
+      "id": "u02_q10",
+      "question": "Our company's shipping fee is lower than ______ because we operate our own trucks.",
+      "translation": "我們公司的運費比他們的（運費）低，因為我們經營自己的貨車隊。",
+      "highlightedSegments": [
+        {
+          "text": "Our company's ",
+          "type": "normal"
+        },
+        {
+          "text": "shipping fee",
+          "type": "clue",
+          "label": "被比較的名詞"
+        },
+        {
+          "text": " is lower ",
+          "type": "normal"
+        },
+        {
+          "text": "than",
+          "type": "clue",
+          "label": "比(後面沒名詞)"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "theirs",
+          "type": "answer",
+          "label": "所有格代名詞"
+        },
+        {
+          "text": " because we operate our own trucks.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "they",
+          "pos": "主格",
+          "explain": "「他們」，不能把運費跟人做比較，且後面沒有動詞。"
+        },
+        {
+          "key": "B",
+          "text": "them",
+          "pos": "受格",
+          "explain": "「他們（受格）」，同樣代表「人」而非「運費」，比較不對等。"
+        },
+        {
+          "key": "C",
+          "text": "their",
+          "pos": "所有格",
+          "explain": "「他們的」，後面直接接 because 沒有名詞，不能單獨用 their。"
+        },
+        {
+          "key": "D",
+          "text": "theirs",
+          "pos": "所有格代名詞",
+          "explain": "「他們的（運費）」，等於 their shipping fee，正解。"
+        }
+      ],
+      "answer": "D",
+      "takeaway": "「A 的東西比 B 的（東西）低」→ than 後面沒有名詞時，選 theirs（= their ＋ 前面提過的名詞）。"
+    },
+    {
+      "id": "u02_q11",
+      "question": "Employees should familiarize ______ with the new expense policy before traveling abroad.",
+      "translation": "員工在出國出差前，應該讓自己熟悉新的費用報銷政策。",
+      "highlightedSegments": [
+        {
+          "text": "Employees",
+          "type": "clue",
+          "label": "主詞(員工們)"
+        },
+        {
+          "text": " should ",
+          "type": "normal"
+        },
+        {
+          "text": "familiarize",
+          "type": "clue",
+          "label": "使…熟悉"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "themselves",
+          "type": "answer",
+          "label": "指回員工自己"
+        },
+        {
+          "text": " with the new expense policy before traveling abroad.",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "they",
+          "pos": "主格",
+          "explain": "「他們」，動詞 familiarize 後面不能放主格。"
+        },
+        {
+          "key": "B",
+          "text": "them",
+          "pos": "受格",
+          "explain": "「他們（指別人）」，這裡是員工讓「自己」熟悉政策，必須用反身代名詞。"
+        },
+        {
+          "key": "C",
+          "text": "themselves",
+          "pos": "反身代名詞",
+          "explain": "「他們自己」，符合多益必考固定片語 familiarize oneself with（使自己熟悉），正解。"
+        },
+        {
+          "key": "D",
+          "text": "their",
+          "pos": "所有格",
+          "explain": "「他們的」，後面是介系詞 with，沒有名詞給它修飾。"
+        }
+      ],
+      "answer": "C",
+      "takeaway": "看到「familiarize ______ with（讓自己熟悉……）」，主詞與受詞同一群人，必選反身代名詞！"
+    },
+    {
+      "id": "u02_q12",
+      "question": "Mr. Chen was promoted to regional director because of ______ outstanding sales performance.",
+      "translation": "陳先生因為他傑出的銷售表現，獲晉升為區域總監。",
+      "highlightedSegments": [
+        {
+          "text": "Mr. Chen was promoted to regional director because of ",
+          "type": "normal"
+        },
+        {
+          "text": "his",
+          "type": "answer",
+          "label": "缺所有格"
+        },
+        {
+          "text": " ",
+          "type": "normal"
+        },
+        {
+          "text": "outstanding sales performance",
+          "type": "clue",
+          "label": "名詞片語"
+        },
+        {
+          "text": ".",
+          "type": "normal"
+        }
+      ],
+      "options": [
+        {
+          "key": "A",
+          "text": "he",
+          "pos": "主格",
+          "explain": "「他」，介系詞片語 because of 後面不能放主格。"
+        },
+        {
+          "key": "B",
+          "text": "his",
+          "pos": "所有格",
+          "explain": "「他的」，修飾後面的名詞片語 outstanding sales performance，正解。"
+        },
+        {
+          "key": "C",
+          "text": "him",
+          "pos": "受格",
+          "explain": "「他（受格）」，後面已有核心名詞 performance，不能再放受格 him。"
+        },
+        {
+          "key": "D",
+          "text": "himself",
+          "pos": "反身代名詞",
+          "explain": "「他自己」，不能用來修飾後面的名詞片語。"
+        }
+      ],
+      "answer": "B",
+      "takeaway": "即使前面有介系詞（because of），只要空格後面還跟著名詞（performance），還是要選所有格 his！"
+    }
+  ]
+}
